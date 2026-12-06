@@ -21,4 +21,16 @@ PAGES=[
   "AI는 500페이지를 3분 만에 쓸 수 있다. 하지만 500시간 동안 살아온 생각을 다섯 줄에 담아 누군가의 마음과 생각에 도달하는 일은, 글을 생성하는 일이 아니라 한 인간이 자기 삶으로 만들어 온 것을 나누는 일이다.\n"
   "⟦If AI can do it for us, does that mean we no longer need to learn how to do it ourselves?⟧",
   "")]
-make(th,NO,'AI 시대의 외국어','output/bonus03_critic_page',cover,[],PAGES,HL='#F9C5CB',CHIP="JINA'S CRITIC")
+wA=[Pill('단어 · 표현 정리 1'),Head([[('생각을 ',False),('전하는 말',True)]]),
+  Word('translate','번역하다','AI can translate my words in seconds.'),
+  Word('polish','다듬다','AI can polish a sentence.'),
+  Word('convey','전달하다','Language conveys more than information.'),
+  Word('compress','압축하다','She compressed her ideas into five lines.'),
+  Word('reach','도달하다','Words can reach another person\'s mind.')]
+wB=[Pill('단어 · 표현 정리 2'),Head([[('배움이 주는 ',False),('보상',True)]]),
+  Word('curiosity','호기심','Curiosity is where learning starts.'),
+  Word('self-efficacy','자기효능감','Writing it myself builds self-efficacy.'),
+  Word('sense of accomplishment','성취감','I felt a sense of accomplishment.'),
+  Word('barrier','장벽','AI can lower the language barrier.'),
+  Word('generate','생성하다','AI can generate 500 pages in minutes.')]
+make(th,NO,'AI 시대의 외국어','output/bonus03_critic_page',cover,[wA,wB],PAGES,HL='#F9C5CB',CHIP="JINA'S CRITIC")
