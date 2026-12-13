@@ -19,16 +19,19 @@
     {
      "v": "turn up",
      "m": "소리를 높이다 / 나타나다",
-     "ex": "Turn up the music!"
+     "ex": "Turn up the music!",
+     "ko": "음악 소리 좀 키워!"
     },
     {
      "v": "turn down",
-     "m": "소리를 줄이다 / 거절하다"
+     "m": "소리를 줄이다 / 거절하다",
+     "ko": "TV 소리 좀 줄여줄래? 너무 시끄러워."
     },
     {
      "v": "turn off",
      "m": "(전원을) 끄다",
-     "ex": "Turn off the stove."
+     "ex": "Turn off the stove.",
+     "ko": "가스레인지 끄는 거 잊지 마."
     }
    ],
    "ex": [
@@ -45,17 +48,20 @@
    "opts": [
     {
      "v": "put off",
-     "m": "미루다, 연기하다"
+     "m": "미루다, 연기하다",
+     "ko": "숙제 미루는 것 좀 그만해."
     },
     {
      "v": "put on",
      "m": "입다 / 켜다 / (살이) 찌다",
-     "ex": "Put on a jacket; it's chilly."
+     "ex": "Put on a jacket; it's chilly.",
+     "ko": "재킷 입어, 밖이 쌀쌀해."
     },
     {
      "v": "put away",
      "m": "제자리에 치우다",
-     "ex": "Put away your toys."
+     "ex": "Put away your toys.",
+     "ko": "장난감 제자리에 치워."
     }
    ],
    "ex": [
@@ -73,16 +79,19 @@
     {
      "v": "go on",
      "m": "계속되다 / 일어나다",
-     "ex": "The show must go on."
+     "ex": "The show must go on.",
+     "ko": "쇼는 계속되어야 한다."
     },
     {
      "v": "go out",
      "m": "외출하다 / 불이 꺼지다",
-     "ex": "The power went out."
+     "ex": "The power went out.",
+     "ko": "폭풍우가 치는 동안 정전이 됐어."
     },
     {
      "v": "go off",
-     "m": "(알람·경보가) 울리다"
+     "m": "(알람·경보가) 울리다",
+     "ko": "오늘 아침에 알람이 울리지 않았어."
     }
    ],
    "ex": [

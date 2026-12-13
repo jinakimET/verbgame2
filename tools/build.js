@@ -38,7 +38,8 @@ body{width:1080px;height:1920px;background:${P.bg};font-family:PL,sans-serif;col
 .cov-t{font-family:NB;font-size:124px;line-height:1.22;margin-top:50px;word-break:keep-all}
 .cov-t em{font-style:normal;color:${P.accent}}
 .cov-s{font-size:46px;font-weight:600;margin-top:26px;color:${P.accent}}
-.sum{display:flex;flex-direction:column;gap:20px;margin-top:28px}.sum .g{background:#ffffff12;border-radius:30px;padding:16px 30px}.sum .t{font-size:34px;font-weight:800;margin-bottom:8px;padding-bottom:10px;border-bottom:3px solid ${P.accent}55}.sum .r{display:flex;align-items:baseline;gap:18px;padding:5px 10px;border-radius:14px}.sum .r .v{font-family:PF;font-size:52px;flex:none;width:270px;color:${P.accent}}.sum .r .m{font-size:34px;font-weight:600}.sum .r.ok{background:${P.accent};color:${P.bg};opacity:1}\n.row{display:flex;justify-content:center;margin-top:auto}`;
+.sum{display:flex;flex-direction:column;gap:14px;margin-top:20px}.sum .g{background:#ffffff12;border-radius:30px;padding:8px 30px;display:flex;flex-direction:column}.sum .r{padding:6px 0}.sum .r+.r{border-top:2px solid ${P.accent}33}.sum .vl{display:flex;align-items:baseline;gap:16px}.sum .v{font-family:PF;font-size:50px;color:${P.accent}}.sum .m{font-size:28px;font-weight:600;opacity:.8}.sum .k{font-size:34px;font-weight:600;margin-top:2px}
+.row{display:flex;justify-content:center;margin-top:auto}`;
 const L=['A','B','C'];
 const hl=(s,w)=>s.replace(w,`<b>${w}</b>`);
 const page=b=>`<html><head><meta charset=utf-8><style>${css}</style></head><body><div class=safe>${b}</div></body></html>`;
@@ -49,7 +50,7 @@ ep.q.forEach((q,i)=>{const n=i+1;
  const a=q.opts[q.ans];
  cards.push([`${String(n*2).padStart(2,'0')}-a${n}`,page(`<div class=badge>정답 ${L[q.ans]}</div><div class=ans>${a.v}</div><div class=mean>${a.m}</div><div class=ex><div class=e>${hl(q.ex[0],q.key||a.v.split(' ')[0])}</div><div class=k>${q.ex[1]}</div></div><div class=mini>${q.opts.map((o,j)=>j==q.ans?'':`<div><div class=h>${o.v}<small>${o.m}</small></div><div class=e>${o.ex}</div></div>`).join('')}</div><div class=row><div class=chick style="width:240px;height:259px"></div></div>`)]);
 });
-cards.push(['99-end',page(`<div class=badge>EP.${ep.no} 정리</div><div class=sum>${ep.q.map(q=>`<div class=g><div class=t>${q.sit.replace(/<br>/g,' ')}</div>${q.opts.map((o,j)=>`<div class=r><span class=v>${o.v}</span><span class=m>${o.m}</span></div>`).join('')}</div>`).join('')}</div><div class=row><div class=chick style="width:150px;height:162px"></div></div>`)]);
+cards.push(['99-end',page(`<div class=badge>EP.${ep.no} 정리</div><div class=sum>${ep.q.map(q=>`<div class=g>${q.opts.map(o=>`<div class=r><div class=vl><span class=v>${o.v}</span><span class=m>${o.m}</span></div><div class=k>${o.ko}</div></div>`).join('')}</div>`).join('')}</div>`)]);
 (async()=>{const br=await chromium.launch();const pg=await br.newPage({viewport:{width:1080,height:1920}});
 for(const [n,h] of cards){const f=path.join(outDir,`${n}.html`);fs.writeFileSync(f,h);await pg.goto('file://'+f);await pg.evaluate(()=>document.fonts.ready);await pg.screenshot({path:path.join(outDir,`${n}.png`)});console.log(n)}
 await br.close()})();
