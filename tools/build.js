@@ -18,6 +18,7 @@ body{width:1080px;height:1920px;background:${P.bg};font-family:PL,sans-serif;col
 .chick{width:360px;height:389px;background:url(${root}/assets/character/chick.png) center/cover;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 62%,transparent 100%)}
 .sit{font-family:NB;font-size:104px;line-height:1.28;margin-top:60px;word-break:keep-all}
 .gloss{font-size:38px;font-weight:600;color:${P.accent};margin-top:26px}
+.en{font-family:PF;font-size:88px;line-height:1.3;margin-top:64px;padding-left:8px}.en u{display:inline-block;width:250px;height:8px;background:${P.accent};text-decoration:none;margin:0 6px;border-radius:4px}
 .opts{margin-top:auto;margin-bottom:20px;display:flex;flex-direction:column;gap:26px}
 .opt{display:flex;align-items:center;gap:30px;background:${P.paper};color:${P.bg};border-radius:36px;padding:26px 36px}
 .opt .l{width:84px;height:84px;border-radius:50%;background:${P.bg};color:${P.accent};font-family:PF;font-size:50px;display:flex;align-items:center;justify-content:center;flex:none}
@@ -44,7 +45,7 @@ const page=b=>`<html><head><meta charset=utf-8><style>${css}</style></head><body
 const cards=[];
 cards.push(['00-cover',page(`<div class=badge>EP.${ep.no}</div><div class=kicker>${ep.theme}</div><div class=cov-t>${ep.coverTitle}</div><div class=cov-s>${ep.coverSub}</div><div class=row><div class=chick style="width:520px;height:562px"></div></div>`)]);
 ep.q.forEach((q,i)=>{const n=i+1;
- cards.push([`${String(n*2-1).padStart(2,'0')}-q${n}`,page(`<div class=badge>Q${n} / ${ep.q.length}</div><div class=sit>${q.sit}</div><div class=gloss>${q.gloss}</div><div class=opts>${q.opts.map((o,j)=>`<div class=opt><div class=l>${L[j]}</div><div class=v>${o.v}</div></div>`).join('')}</div>`)]);
+ cards.push([`${String(n*2-1).padStart(2,'0')}-q${n}`,page(`<div class=badge>Q${n} / ${ep.q.length}</div><div class=sit>${q.sit}</div><div class=gloss>${q.gloss}</div><div class=en>${q.en}</div><div class=opts>${q.opts.map((o,j)=>`<div class=opt><div class=l>${L[j]}</div><div class=v>${o.v}</div></div>`).join('')}</div>`)]);
  const a=q.opts[q.ans];
  cards.push([`${String(n*2).padStart(2,'0')}-a${n}`,page(`<div class=badge>정답 ${L[q.ans]}</div><div class=ans>${a.v}</div><div class=mean>${a.m}</div><div class=ex><div class=e>${hl(q.ex[0],q.key||a.v.split(' ')[0])}</div><div class=k>${q.ex[1]}</div></div><div class=mini>${q.opts.map((o,j)=>j==q.ans?'':`<div><div class=h>${o.v}<small>${o.m}</small></div><div class=e>${o.ex}</div></div>`).join('')}</div><div class=row><div class=chick style="width:240px;height:259px"></div></div>`)]);
 });

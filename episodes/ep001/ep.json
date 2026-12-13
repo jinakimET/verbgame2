@@ -1,13 +1,95 @@
-{"no":"001","theme":"같은 동사 · 다른 전치사","coverTitle":"원어민은 이럴 때<br><em>뭐라고</em> 말할까?","coverSub":"구동사 3택 퀴즈 · 3문제",
-"palette":{"bg":"#17411B","accent":"#ECF665","paper":"#F4F8CF","ink":"#17411B"},
-"q":[
-{"sit":"TV 소리 좀<br>줄여줄래?","gloss":"볼륨이 너무 커서 시끄러울 때","ans":1,"key":"turn down",
- "opts":[{"v":"turn up","m":"소리를 높이다 / 나타나다","ex":"Turn up the music!"},{"v":"turn down","m":"소리를 줄이다 / 거절하다"},{"v":"turn off","m":"(전원을) 끄다","ex":"Turn off the stove."}],
- "ex":["Can you turn down the TV? It's so loud.","TV 소리 좀 줄여줄래? 너무 시끄러워."]},
-{"sit":"숙제 좀<br>그만 미뤄!","gloss":"해야 할 일을 자꾸 뒤로 미룰 때","ans":0,"key":"putting off",
- "opts":[{"v":"put off","m":"미루다, 연기하다"},{"v":"put on","m":"입다 / 켜다 / (살이) 찌다","ex":"Put on a jacket; it's chilly."},{"v":"put away","m":"제자리에 치우다","ex":"Put away your toys."}],
- "ex":["Stop putting off your homework.","숙제 미루는 것 좀 그만해."]},
-{"sit":"오늘 아침에<br>알람이 안 울렸어!","gloss":"알람이 작동하지 않아 늦잠 잤을 때","ans":2,"key":"go off",
- "opts":[{"v":"go on","m":"계속되다 / 일어나다","ex":"The show must go on."},{"v":"go out","m":"외출하다 / 불이 꺼지다","ex":"The power went out."},{"v":"go off","m":"(알람·경보가) 울리다"}],
- "ex":["My alarm didn't go off this morning.","오늘 아침에 알람이 울리지 않았어."]}
-]}
+{
+ "no": "001",
+ "theme": "같은 동사 · 다른 전치사",
+ "coverTitle": "원어민은 이럴 때<br><em>뭐라고</em> 말할까?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#17411B",
+  "accent": "#ECF665",
+  "paper": "#F4F8CF",
+  "ink": "#17411B"
+ },
+ "q": [
+  {
+   "sit": "TV 소리 좀<br>줄여줄래?",
+   "gloss": "볼륨이 너무 커서 시끄러울 때",
+   "ans": 1,
+   "key": "turn down",
+   "opts": [
+    {
+     "v": "turn up",
+     "m": "소리를 높이다 / 나타나다",
+     "ex": "Turn up the music!"
+    },
+    {
+     "v": "turn down",
+     "m": "소리를 줄이다 / 거절하다"
+    },
+    {
+     "v": "turn off",
+     "m": "(전원을) 끄다",
+     "ex": "Turn off the stove."
+    }
+   ],
+   "ex": [
+    "Can you turn down the TV? It's so loud.",
+    "TV 소리 좀 줄여줄래? 너무 시끄러워."
+   ],
+   "en": "Can you <u></u> the TV?<br>It's so loud."
+  },
+  {
+   "sit": "숙제 좀<br>그만 미뤄!",
+   "gloss": "해야 할 일을 자꾸 뒤로 미룰 때",
+   "ans": 0,
+   "key": "putting off",
+   "opts": [
+    {
+     "v": "put off",
+     "m": "미루다, 연기하다"
+    },
+    {
+     "v": "put on",
+     "m": "입다 / 켜다 / (살이) 찌다",
+     "ex": "Put on a jacket; it's chilly."
+    },
+    {
+     "v": "put away",
+     "m": "제자리에 치우다",
+     "ex": "Put away your toys."
+    }
+   ],
+   "ex": [
+    "Stop putting off your homework.",
+    "숙제 미루는 것 좀 그만해."
+   ],
+   "en": "Don't <u></u> your<br>homework any longer."
+  },
+  {
+   "sit": "오늘 아침에<br>알람이 안 울렸어!",
+   "gloss": "알람이 작동하지 않아 늦잠 잤을 때",
+   "ans": 2,
+   "key": "go off",
+   "opts": [
+    {
+     "v": "go on",
+     "m": "계속되다 / 일어나다",
+     "ex": "The show must go on."
+    },
+    {
+     "v": "go out",
+     "m": "외출하다 / 불이 꺼지다",
+     "ex": "The power went out."
+    },
+    {
+     "v": "go off",
+     "m": "(알람·경보가) 울리다"
+    }
+   ],
+   "ex": [
+    "My alarm didn't go off this morning.",
+    "오늘 아침에 알람이 울리지 않았어."
+   ],
+   "en": "My alarm didn't<br><u></u> this morning."
+  }
+ ]
+}
