@@ -42,7 +42,7 @@ body{width:1080px;height:1920px;background:${P.bg};font-family:PL,sans-serif;col
 .row{display:flex;justify-content:center;margin-top:auto}`;
 const L=['A','B','C'];
 const hl=(s,w)=>s.replace(w,`<b>${w}</b>`);
-const page=b=>`<html><head><meta charset=utf-8><style>${css}</style></head><body><div class=safe>${b}</div></body></html>`;
+const page=(b,c)=>`<html><head><meta charset=utf-8><style>${css}</style></head><body><div class=safe${c?` style="justify-content:center"`:''}>${b}</div></body></html>`;
 const cards=[];
 cards.push(['00-cover',page(`<div class=badge>EP.${ep.no}</div><div class=kicker>${ep.theme}</div><div class=cov-t>${ep.coverTitle}</div><div class=cov-s>${ep.coverSub}</div><div class=row><div class=chick style="width:520px;height:562px"></div></div>`)]);
 ep.q.forEach((q,i)=>{const n=i+1;
@@ -50,7 +50,7 @@ ep.q.forEach((q,i)=>{const n=i+1;
  const a=q.opts[q.ans];
  cards.push([`${String(n*2).padStart(2,'0')}-a${n}`,page(`<div class=badge>정답 ${L[q.ans]}</div><div class=ans>${a.v}</div><div class=mean>${a.m}</div><div class=ex><div class=e>${hl(q.ex[0],q.key||a.v.split(' ')[0])}</div><div class=k>${q.ex[1]}</div></div><div class=mini>${q.opts.map((o,j)=>j==q.ans?'':`<div><div class=h>${o.v}<small>${o.m}</small></div><div class=e>${o.ex}</div></div>`).join('')}</div><div class=row><div class=chick style="width:240px;height:259px"></div></div>`)]);
 });
-cards.push(['99-end',page(`<div class=badge>EP.${ep.no} 정리</div><div class=sum>${ep.q.map(q=>`<div class=g>${q.opts.map(o=>`<div class=r><div class=vl><span class=v>${o.v}</span><span class=m>${o.m}</span></div><div class=k>${o.ko}</div></div>`).join('')}</div>`).join('')}</div>`)]);
+cards.push(['99-end',page(`<div class=badge>EP.${ep.no} 정리</div><div class=sum>${ep.q.map(q=>`<div class=g>${q.opts.map(o=>`<div class=r><div class=vl><span class=v>${o.v}</span><span class=m>${o.m}</span></div><div class=k>${o.ko}</div></div>`).join('')}</div>`).join('')}</div>`,1)]);
 (async()=>{const br=await chromium.launch();const pg=await br.newPage({viewport:{width:1080,height:1920}});
 for(const [n,h] of cards){const f=path.join(outDir,`${n}.html`);fs.writeFileSync(f,h);await pg.goto('file://'+f);await pg.evaluate(()=>document.fonts.ready);await pg.screenshot({path:path.join(outDir,`${n}.png`)});console.log(n)}
 await br.close()})();
