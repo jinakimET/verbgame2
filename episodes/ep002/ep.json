@@ -1,0 +1,19 @@
+{"no":"002","theme":"뜻이 비슷한 구동사","coverTitle":"비슷해 보여도<br><em>딱 맞는 말</em>은?","coverSub":"구동사 3택 퀴즈 · 3문제",
+"palette":{"bg":"#002941","accent":"#FD6E6E","paper":"#B6DFED","ink":"#002941"},
+"q":[
+{"sit":"비 때문에 소풍이<br>아예 취소됐어!","gloss":"예정된 일을 없던 일로 했을 때","en":"They <u></u> the picnic<br>because of the rain.","ans":2,"key":"called off",
+ "opts":[{"v":"put off","m":"미루다, 연기하다","ex":"Let's put off the meeting until Monday.","ko":"회의는 월요일로 미루자."},
+  {"v":"hold off","m":"(결정·착수를) 일시 보류하다","ex":"Let's hold off on deciding until we know more.","ko":"더 알게 될 때까지 결정은 보류하자."},
+  {"v":"call off","m":"취소하다, 없던 일로 하다","ko":"콘서트가 막판에 취소됐어."}],
+ "ex":["The concert was called off at the last minute.","콘서트가 막판에 취소됐어."]},
+{"sit":"이 수학 문제, 도무지<br>풀리지가 않아!","gloss":"머리를 써서 해결 방법을 알아내려 할 때","en":"I couldn't <u></u> this<br>math problem at all.","ans":0,"key":"figure out",
+ "opts":[{"v":"figure out","m":"(머리를 써서) 이해하다, 풀어내다","ko":"이 앱이 어떻게 작동하는지 모르겠어."},
+  {"v":"find out","m":"(사실·정보를) 알아내다","ex":"I found out she's moving to Busan.","ko":"그녀가 부산으로 이사 간다는 걸 알게 됐어."},
+  {"v":"think over","m":"곰곰이 생각해 보다","ex":"Think it over and let me know.","ko":"잘 생각해 보고 알려줘."}],
+ "ex":["I can't figure out how this app works.","이 앱이 어떻게 작동하는지 모르겠어."]},
+{"sit":"고객 불만, 원인부터<br>조사해 볼게요.","gloss":"문제의 원인을 깊이 조사할 때","en":"We'll <u></u> the<br>complaint right away.","ans":1,"key":"looking into",
+ "opts":[{"v":"look up","m":"(정보를) 찾아보다","ex":"I looked up the train times online.","ko":"기차 시간을 인터넷으로 찾아봤어."},
+  {"v":"look into","m":"조사하다, 면밀히 검토하다","ko":"경찰이 화재 원인을 조사하고 있어."},
+  {"v":"look over","m":"대충 훑어보다, 검토하다","ex":"Could you look over my resume?","ko":"내 이력서 좀 훑어봐 줄래?"}],
+ "ex":["Police are looking into the cause of the fire.","경찰이 화재 원인을 조사하고 있어."]}
+]}
