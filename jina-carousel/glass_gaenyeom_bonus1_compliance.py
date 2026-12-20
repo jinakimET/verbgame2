@@ -1,7 +1,7 @@
-# No.27 준수: 겉으로만 따르는 동조 — 새 양식. 켈먼 3과정 1/3. 컬러칩: 번트 오렌지 계열 (#3B1708 #E8743B #F6C28B)
+# 개념편 번외 1 준수: 겉으로만 따르는 동조 — 새 양식. 켈먼 3과정 1/3. 컬러칩: 번트 오렌지 계열 (#3B1708 #E8743B #F6C28B)
 from newfmt import *
 th=Theme(base='#2A1006',blobs=['#E8743B','#9C3F16','#F6C28B'],acc='#F6C28B',acc_txt='#2A1006',soft='#FFEBD6',dim=0.5)
-NO='No.27'
+NO='개념편 번외 1'
 cover=[Card([Pill(f'{NO} · 심리'),
   Gap(20),Head(['겉으론 따르고',[('속',True),('은 그대로?',False)]],size=100),Gap(10),
   Text('눈치와 보상 때문에\n따르는 동조, 준수',46,bold=True,lh=1.45),
@@ -26,4 +26,4 @@ wA=[Pill('기출 단어 · 2024 수능 37번'),Head([[('따르게 ',False),('만
   Word('sanction','제재하다','A group may sanction those who break a norm.'),
   Word('conformity','순응','Conformity keeps a group together.'),
   Word('privately','속으로, 사적으로','She privately disagreed with the group.')]
-make(th,NO,'준수: 겉으로만 따르는 동조','output/no27_glass',cover,[wA],PAGES,HL='#F7D3AE')
+make(th,NO,'준수: 겉으로만 따르는 동조','output/gaenyeom_bonus1_compliance',cover,[wA],PAGES,HL='#F7D3AE')

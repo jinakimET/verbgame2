@@ -1,7 +1,7 @@
-# No.29 내면화: 내 신념이 된 동조 — 새 양식. 켈먼 3과정 3/3. 컬러칩: 인디고 계열 (#15133F #6C63E8 #D7D3FF)
+# 개념편 번외 3 내면화: 내 신념이 된 동조 — 새 양식. 켈먼 3과정 3/3. 컬러칩: 인디고 계열 (#15133F #6C63E8 #D7D3FF)
 from newfmt import *
 th=Theme(base='#110F36',blobs=['#6C63E8','#3A33A8','#D7D3FF'],acc='#D7D3FF',acc_txt='#110F36',soft='#ECEAFF',dim=0.5)
-NO='No.29'
+NO='개념편 번외 3'
 cover=[Card([Pill(f'{NO} · 심리'),
   Gap(20),Head(['남이 안 봐도',[('똑같이',True),(' 하는 이유',False)]],size=100),Gap(10),
   Text('내 신념이 된 동조,\n내면화',46,bold=True,lh=1.45),
@@ -26,4 +26,4 @@ wA=[Pill('기출 단어 · 2027 수능 36번 외'),Head([[('스스로 ',False),(
   Word('motivated','동기가 부여된 (2026 수능 29번)','She is motivated by her own goals.'),
   Word('innate','선천적인 (2024 수능 29번)','Some habits are innate, others are learned.'),
   Word('desirable','바람직한 (2025 수능 20번)','Daily exercise is a desirable habit.')]
-make(th,NO,'내면화: 내 신념이 된 동조','output/no29_glass',cover,[wA],PAGES,HL='#D9D5FF')
+make(th,NO,'내면화: 내 신념이 된 동조','output/gaenyeom_bonus3_internalisation',cover,[wA],PAGES,HL='#D9D5FF')

@@ -1,7 +1,7 @@
-# No.28 동일시: 되고 싶어서 따라 하는 동조 — 새 양식. 켈먼 3과정 2/3. 컬러칩: 딥 틸 계열 (#06302E #1FA89A #BDEDE4)
+# 개념편 번외 2 동일시: 되고 싶어서 따라 하는 동조 — 새 양식. 켈먼 3과정 2/3. 컬러칩: 딥 틸 계열 (#06302E #1FA89A #BDEDE4)
 from newfmt import *
 th=Theme(base='#052725',blobs=['#1FA89A','#0F6B63','#BDEDE4'],acc='#BDEDE4',acc_txt='#052725',soft='#E3F7F2',dim=0.5)
-NO='No.28'
+NO='개념편 번외 2'
 cover=[Card([Pill(f'{NO} · 심리'),
   Gap(20),Head(['닮고 싶어서',[('따라',True),(' 하는 마음',False)]],size=100),Gap(10),
   Text('좋아하는 집단이 되려는\n동조, 동일시',46,bold=True,lh=1.45),
@@ -26,4 +26,4 @@ wA=[Pill('기출 단어 · 2027 수능 33번'),Head([[('집단과 ',False),('개
   Word('cultural','문화의','Cultural norms differ by place.'),
   Word('anthropologists','인류학자들','Anthropologists study cultures.'),
   Word('imitate','모방하다 (2024 수능 29번)','Children imitate the people they admire.')]
-make(th,NO,'동일시: 되고 싶어서 따라 하는 동조','output/no28_glass',cover,[wA],PAGES,HL='#C9EFE6')
+make(th,NO,'동일시: 되고 싶어서 따라 하는 동조','output/gaenyeom_bonus2_identification',cover,[wA],PAGES,HL='#C9EFE6')
