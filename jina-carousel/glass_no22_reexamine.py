@@ -16,10 +16,10 @@ PAGES=[
   "이 사고는 늘 번거롭다. 떠오른 생각을 그대로 받아들이려는 관성을 이겨야 하기 때문이다. 해설서는 이를 더 알아볼 때까지 판단을 미루는 일이라고 요약한다.\n"
   "⟦성찰적 사고는 떠오른 믿음을 곧바로 믿지 않고, 근거를 찾을 때까지 판단을 미루는 일이다.⟧ 그렇다면 이 사고는 수능 지문에서 어떤 단어로 나타날까?",
   "출처: J. Dewey, How We Think (1910) · 정의의 표현은 해설서 요약 기준(2차)"),
- ("2027학년도 수능 29번의 주제는 ‘믿음을 재검토하는 사고’이다. 이 배경을 알고 읽으면 reexamine(재검토하다), reflectively(성찰적으로), critically(비판적으로), evidence(증거), beliefs(믿음)가 한 줄로 이어진다.\n"
-  "솔깃한(tempting) 생각이나 앞뒤가 맞는(consistent) 생각도 근거를 따져 본 뒤에야 믿을 수 있다. 데카르트의 의심과 듀이의 성찰은 바로 그 순서를 말한다.\n"
+ ("2027학년도 수능 29번 원문은 이렇게 시작한다. 사람은 객관적 증거가 거의 없어도 자기 믿음(beliefs)과 맞는 생각을 믿는 경향이 있다. 그래서 신중한 사람은 믿음을 지키기만 하지 않고 시험한다. 새 증거가 맞지 않으면 다른 관점에서 재검토한다(reexamine).\n"
+  "성찰적으로(reflectively) 생각하면 증거(evidence)에 따라 믿음을 조정할 수 있다. 그러면 솔깃하다(tempting)거나 오래 믿어 온 것과 일치한다(consistent)는 이유만으로 새 생각을 받아들이지 않는다.\n"
   "⟦믿음을 다시 따져 보는 일은, 의심에서 시작해 근거에서 끝난다.⟧",
-  "")]
+  "출처: 2027학년도 수능 29번 원문 대조")]
 wA=[Pill('기출 단어 · 2027 수능 29번'),Head([[('믿음을 ',False),('따지다',True)]]),
   Word('reexamine','재검토하다','Reexamine your beliefs often.'),
   Word('reflectively','성찰적으로','Think reflectively before you decide.'),
@@ -28,7 +28,7 @@ wA=[Pill('기출 단어 · 2027 수능 29번'),Head([[('믿음을 ',False),('따
   Word('beliefs','믿음','Old beliefs can be wrong.')]
 wB=[Pill('기출 단어 · 2027 수능 29번'),Head([[('생각의 ',False),('함정',True)]]),
   Word('tempting','솔깃한','It is tempting to agree quickly.'),
-  Word('consistent','일관된, 앞뒤가 맞는','A consistent story is not always true.'),
+  Word('consistent','일치하는, 일관된','A consistent story is not always true.'),
   Word('entertained','품었다','She entertained a new idea.'),
   Word('objectify','객관화하다','Try to objectify your own view.'),
   Word('largely','대체로','Beliefs are largely habits.')]

@@ -16,15 +16,14 @@ PAGES=[
   "말하기도 마찬가지이다. 설은 《언어 행위》에서 ‘약속하기’ 같은 말의 행위를 규칙으로 분석했다. 약속은 그 말을 약속으로 인정하는 규칙이 있어야 성립한다. 같은 이유로 계약도, 법인이 계약을 맺는 일도 규칙이 있어야 가능한 행동이다.\n"
   "⟦규칙은 이미 있던 행동을 다듬을 뿐 아니라, 새로운 행동이 존재하게 한다.⟧ 그렇다면 이 생각은 수능 지문에서 어떤 말로 나올까?",
   "출처: Searle, Speech Acts (1969) · 계약과 법인에 대한 적용은 이 편의 예시임"),
- ("2025학년도 수능 34번의 주제는 ‘규칙이 행동과 활동을 만든다’이다. 이 배경을 알고 읽으면 regulate(규제하다)와 constitutes(구성하다)가 어떻게 다른지, constrain(제약하다)과 opportunity(기회)가 왜 한 쌍으로 나오는지 보인다.\n"
-  "contracting(계약하는), corporations(기업), trustees(수탁자), guardians(보호자)처럼 규칙이 있어야 생기는 역할도 같은 맥락에 놓인다.\n"
-  "⟦규칙은 행동을 제약하기도 하지만, 그 행동을 가능하게도 한다.⟧",
-  "")]
+ ("2025학년도 수능 34번 원문은 야구로 시작한다. 야구의 규칙은 선수의 행동을 규제(regulate)할 뿐 아니라, 야구를 한다는 행동 자체를 구성한다(constitutes). 악보도 규칙이지만 음악이라는 행동의 틀을 만든다. 법도 같다. 법인(corporations)을 세우고, 유언과 신탁을 쓰고, 유통 증권(negotiable instruments)을 만들고, 계약(contracting)을 맺는 일이 가능해진다. 판사·수탁자(trustees)·보호자(guardians) 같은 역할도 법이 만든다.\n"
+  "⟦역할을 정하는 법은 그 역할을 맡은 사람의 행동을 제약(constrain)하지만, 역할 자체도 만든다. 규칙이 없으면 그 역할을 맡을 기회(opportunity)도 없다.⟧",
+  "출처: 2025학년도 수능 34번 원문 대조 · 원문의 예는 야구와 악보이고, 앞쪽의 체스·축구 예는 설의 설명")]
 wA=[Pill('기출 단어 · 2025 수능 34번'),Head([[('규칙의 ',False),('두 얼굴',True)]]),
   Word('regulate','규제하다','Rules regulate our behavior.'),
   Word('constitutes','구성하다','This rule constitutes the game.'),
-  Word('negotiable','협상 가능한','The terms are negotiable.'),
-  Word('instruments','수단, 도구','Rules are instruments of cooperation.'),
+  Word('negotiable','유통 가능한','The terms are negotiable.'),
+  Word('instruments','증권, 수단','Rules are instruments of cooperation.'),
   Word('constrain','제약하다','Rules constrain what we can do.')]
 wB=[Pill('기출 단어 · 2025 수능 34번'),Head([[('규칙이 만든 ',False),('역할',True)]]),
   Word('corporations','기업, 법인','Corporations exist by law.'),
