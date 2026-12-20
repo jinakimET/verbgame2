@@ -46,6 +46,7 @@ def page_height(paras,sz):
 def make(th,NO,TOPIC,OUT,cover,words,PAGES,HL,CHIP='수능 빈출 배경지식'):
     """words: 단어 슬라이드(블록 리스트)들의 리스트"""
     os.makedirs(OUT,exist_ok=True)
+    import re as _re; _m=_re.match(r'(no|bonus)(\d+)_glass$',os.path.basename(OUT.rstrip('/'))); P=((_m.group(2) if _m.group(1)=='no' else 'b'+_m.group(2))+'_') if _m else ''
     n=len(PAGES)
     render(th,[cover]+words,OUT+'/_t',CHIP,label=f'영어지문 세계관 {NO}')
     def chrome(im,idx):
@@ -96,6 +97,6 @@ def make(th,NO,TOPIC,OUT,cover,words,PAGES,HL,CHIP='수능 빈출 배경지식')
             ff=SF(23); fl=wrap(foot,ff,BW)
             for k,l in enumerate(fl): d.text((BX0+PADX,BY1-118+k*32-(len(fl)-1)*32),l,font=ff,fill=GREY)
         pn=f'{idx} / {n}'; fp=SF(26); d.text((BX0+(BX1-BX0-tl(pn,fp))/2,BY1-62),pn,font=fp,fill=GREY)
-        im.save(f'{OUT}/att_{idx+1}.png')
-    os.replace(f'{OUT}/_t_1.png',f'{OUT}/att_1.png')
-    for k in range(len(words)): os.replace(f'{OUT}/_t_{k+2}.png',f'{OUT}/att_{n+2+k}.png')
+        im.save(f'{OUT}/{P}att_{idx+1}.png')
+    os.replace(f'{OUT}/_t_1.png',f'{OUT}/{P}att_1.png')
+    for k in range(len(words)): os.replace(f'{OUT}/_t_{k+2}.png',f'{OUT}/{P}att_{n+2+k}.png')
