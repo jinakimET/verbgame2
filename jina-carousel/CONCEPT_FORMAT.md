@@ -25,6 +25,7 @@
 |---|---|---|---|---|
 | C01 | justification | JUST | 2026 6월 고1 21번 | 41 |
 | C02 | respiratory | RESP | 2026 9월 고1 29번 (+ 2024 7월 고3 37번 respire) | 43 |
-| C03 | resilience | RESI | 2026 10월 고1 35번 | (다음 후보) |
+| C03 | reciprocity | RECI | 2025 5월 고3 37번 (+ 2023 3월 고3 21번) | 38 |
+| C04 | resilience | RESI | 2026 10월 고1 35번 | (다음 후보) |
 
 - 아래 첨자(CO₂ 등)는 본문 글꼴에 없어 네모로 깨진다. CO2로 쓴다.
