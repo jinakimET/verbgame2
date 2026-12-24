@@ -1,0 +1,104 @@
+{
+ "no": "008",
+ "theme": "비즈니스 소통",
+ "coverTitle": "회사에서 쓰는<br><em>소통</em> 구동사는?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#250104",
+  "accent": "#CDF73D",
+  "paper": "#FBE9E4",
+  "ink": "#250104"
+ },
+ "q": [
+  {
+   "sit": "확인해 보고<br>다시 연락드릴게요.",
+   "gloss": "나중에 다시 연락하겠다고 할 때",
+   "en": "Let me check and<br><u></u> you.",
+   "ans": 1,
+   "key": "get back to",
+   "opts": [
+    {
+     "v": "back out of",
+     "m": "(약속·거래에서) 발을 빼다",
+     "ex": "They backed out of the deal at the last minute.",
+     "ko": "그들은 막판에 그 거래에서 발을 뺐어."
+    },
+    {
+     "v": "get back to",
+     "m": "나중에 다시 연락하다",
+     "ko": "내일까지 다시 연락드릴게요."
+    },
+    {
+     "v": "hold onto",
+     "m": "꽉 잡다, 간직하다",
+     "ex": "Hold onto your receipt for a refund.",
+     "ko": "환불받으려면 영수증 잘 간직해."
+    }
+   ],
+   "ex": [
+    "I'll get back to you by tomorrow.",
+    "내일까지 다시 연락드릴게요."
+   ]
+  },
+  {
+   "sit": "어제 보낸 메일 건으로<br>다시 확인차 전화드렸어요.",
+   "gloss": "보낸 건에 대해 후속 조치를 취할 때",
+   "en": "I'm calling to <u></u><br>my email from yesterday.",
+   "ans": 2,
+   "key": "following up on",
+   "opts": [
+    {
+     "v": "sign off on",
+     "m": "~을 최종 승인하다",
+     "ex": "The director hasn't signed off on the budget yet.",
+     "ko": "이사님이 아직 예산을 최종 승인하지 않았어."
+    },
+    {
+     "v": "step down",
+     "m": "(직위에서) 물러나다",
+     "ex": "The CEO announced he will step down next month.",
+     "ko": "CEO가 다음 달 사임한다고 발표했어."
+    },
+    {
+     "v": "follow up on",
+     "m": "~에 대해 후속 조치를 취하다",
+     "ko": "보낸 청구서 관련해서 다시 확인차 연락드려요."
+    }
+   ],
+   "ex": [
+    "I'm following up on the invoice I sent.",
+    "보낸 청구서 관련해서 다시 확인차 연락드려요."
+   ]
+  },
+  {
+   "sit": "우리 전략의 핵심 요점을<br>설명해 드리겠습니다.",
+   "gloss": "계획·아이디어를 자세히 설명할 때",
+   "en": "Let me <u></u> the main<br>points of our strategy.",
+   "ans": 0,
+   "key": "lay out",
+   "opts": [
+    {
+     "v": "lay out",
+     "m": "배치하다 / (계획을) 상세히 설명하다",
+     "ko": "계획을 단계별로 상세히 설명해 드릴게요."
+    },
+    {
+     "v": "lay off",
+     "m": "(직원을) 정리해고하다",
+     "ex": "The company had to lay off 200 workers.",
+     "ko": "회사는 직원 200명을 정리해고해야 했어."
+    },
+    {
+     "v": "hand over",
+     "m": "(업무·권한을) 인계하다",
+     "ex": "I'll hand over all the files before my last day.",
+     "ko": "마지막 근무일 전에 파일을 전부 인계할게요."
+    }
+   ],
+   "ex": [
+    "Let me lay out the plan step by step.",
+    "계획을 단계별로 상세히 설명해 드릴게요."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "no": "010",
+ "theme": "여행·쇼핑·돈",
+ "coverTitle": "여행·쇼핑·돈<br><em>생활 구동사</em>는?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#6D0317",
+  "accent": "#F4EB06",
+  "paper": "#FFE6EC",
+  "ink": "#6D0317"
+ },
+ "q": [
+  {
+   "sit": "도쿄에서 하룻밤<br>경유할 거야.",
+   "gloss": "여행 중 잠시 들러 경유할 때",
+   "en": "We're <u></u> in Tokyo<br>on our way to LA.",
+   "ans": 0,
+   "key": "stopping over",
+   "opts": [
+    {
+     "v": "stop over",
+     "m": "(여행 중) 잠시 들르다, 경유하다",
+     "ko": "우리는 두바이에 하룻밤 경유해."
+    },
+    {
+     "v": "get in",
+     "m": "(기차·비행기가) 도착하다",
+     "ex": "What time does your flight get in?",
+     "ko": "네 비행기 몇 시에 도착해?"
+    },
+    {
+     "v": "pull up",
+     "m": "(차가) 멈춰 서다",
+     "ex": "A taxi pulled up in front of the hotel.",
+     "ko": "택시 한 대가 호텔 앞에 멈춰 섰어."
+    }
+   ],
+   "ex": [
+    "We're stopping over in Dubai for a night.",
+    "우리는 두바이에 하룻밤 경유해."
+   ]
+  },
+  {
+   "sit": "차 사기 전에는<br>여러 곳 비교해 봐야 해.",
+   "gloss": "여러 가게를 돌며 가격을 비교할 때",
+   "en": "It's smart to <u></u><br>before buying a car.",
+   "ans": 1,
+   "key": "shop around",
+   "opts": [
+    {
+     "v": "try on",
+     "m": "(옷·신발을) 입어보다",
+     "ex": "Can I try this jacket on?",
+     "ko": "이 재킷 입어 봐도 돼요?"
+    },
+    {
+     "v": "shop around",
+     "m": "여러 곳을 둘러보며 가격을 비교하다",
+     "ko": "가장 좋은 가격을 찾으려면 여러 곳을 둘러봐야 해."
+    },
+    {
+     "v": "sell out",
+     "m": "매진되다",
+     "ex": "Concert tickets sold out in five minutes.",
+     "ko": "콘서트 표가 5분 만에 매진됐어."
+    }
+   ],
+   "ex": [
+    "You should shop around for the best price.",
+    "가장 좋은 가격을 찾으려면 여러 곳을 둘러봐야 해."
+   ]
+  },
+  {
+   "sit": "다 같이 돈을 모아서<br>사라 선물을 샀어.",
+   "gloss": "돈을 조금씩 보탤 때",
+   "en": "Everyone <u></u> to buy<br>a gift for Sarah.",
+   "ans": 2,
+   "key": "chipped in",
+   "opts": [
+    {
+     "v": "run up",
+     "m": "(청구서·빚을) 쌓다",
+     "ex": "He ran up a huge credit card bill last month.",
+     "ko": "그는 지난달에 신용카드 요금을 엄청 쌓았어."
+    },
+    {
+     "v": "work off",
+     "m": "(칼로리·스트레스를) 운동으로 풀다",
+     "ex": "I went for a run to work off that huge burger.",
+     "ko": "그 큰 버거를 빼려고 달리기하러 갔어."
+    },
+    {
+     "v": "chip in",
+     "m": "돈을 조금씩 보태다",
+     "ko": "우리 모두 파티 비용을 조금씩 보탰어."
+    }
+   ],
+   "ex": [
+    "We all chipped in for the party.",
+    "우리 모두 파티 비용을 조금씩 보탰어."
+   ]
+  }
+ ]
+}

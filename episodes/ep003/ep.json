@@ -1,0 +1,104 @@
+{
+ "no": "003",
+ "theme": "참고 견디고 이겨내기",
+ "coverTitle": "참고, 견디고,<br><em>이겨내는</em> 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#121212",
+  "accent": "#FE5105",
+  "paper": "#FDF9EA",
+  "ink": "#121212"
+ },
+ "q": [
+  {
+   "sit": "이 소음, 더는<br>못 참겠어!",
+   "gloss": "싫은 상황을 계속 견뎌야 할 때",
+   "en": "I can't <u></u> this<br>noise anymore.",
+   "ans": 0,
+   "key": "puts up with",
+   "opts": [
+    {
+     "v": "put up with",
+     "m": "~을 참다, 견디다",
+     "ko": "그녀가 그를 어떻게 참아주는지 모르겠어."
+    },
+    {
+     "v": "hold back",
+     "m": "(감정·눈물을) 참다",
+     "ex": "She couldn't hold back her tears.",
+     "ko": "그녀는 눈물을 참을 수 없었어."
+    },
+    {
+     "v": "give in",
+     "m": "굴복하다, 마지못해 동의하다",
+     "ex": "He finally gave in after hours of arguing.",
+     "ko": "몇 시간 언쟁 끝에 그는 결국 굴복했어."
+    }
+   ],
+   "ex": [
+    "I don't know how she puts up with him.",
+    "그녀가 그를 어떻게 참아주는지 모르겠어."
+   ]
+  },
+  {
+   "sit": "수술 잘 됐어,<br>곧 회복하실 거야.",
+   "gloss": "큰 병·위기를 이겨내고 회복할 때",
+   "en": "The doctor says<br>she'll <u></u>.",
+   "ans": 1,
+   "key": "pulled through",
+   "opts": [
+    {
+     "v": "pull over",
+     "m": "(차를) 길가에 세우다",
+     "ex": "The officer signaled the driver to pull over.",
+     "ko": "경찰관이 운전자에게 차를 세우라고 신호했어."
+    },
+    {
+     "v": "pull through",
+     "m": "(중병·위기를) 이겨내다",
+     "ko": "그는 오랜 투병 끝에 회복했어."
+    },
+    {
+     "v": "pull off",
+     "m": "(어려운 일을) 해내다",
+     "ex": "Nobody thought we could do it, but we pulled it off.",
+     "ko": "아무도 해낼 거라 생각 못 했는데 우리가 해냈어."
+    }
+   ],
+   "ex": [
+    "He pulled through after a long illness.",
+    "그는 오랜 투병 끝에 회복했어."
+   ]
+  },
+  {
+   "sit": "화나도 속으로만<br>꾹꾹 누르지 마.",
+   "gloss": "감정을 억누르고 쌓아둘 때",
+   "en": "Don't <u></u> your<br>feelings like that.",
+   "ans": 2,
+   "key": "bottle up",
+   "opts": [
+    {
+     "v": "chill out",
+     "m": "긴장을 풀다, 진정하다",
+     "ex": "Let's just order pizza and chill out tonight.",
+     "ko": "오늘 밤엔 피자 시켜 먹고 그냥 쉬자."
+    },
+    {
+     "v": "freak out",
+     "m": "기겁하다, 패닉에 빠지다",
+     "ex": "Don't freak out, it's just a spider.",
+     "ko": "기겁하지 마, 그냥 거미야."
+    },
+    {
+     "v": "bottle up",
+     "m": "(감정을) 속으로 억누르다",
+     "ko": "화를 속으로 꾹꾹 누르는 건 건강에 안 좋아."
+    }
+   ],
+   "ex": [
+    "It's not healthy to bottle up your anger.",
+    "화를 속으로 꾹꾹 누르는 건 건강에 안 좋아."
+   ]
+  }
+ ]
+}

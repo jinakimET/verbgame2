@@ -1,0 +1,104 @@
+{
+ "no": "006",
+ "theme": "시작과 마무리",
+ "coverTitle": "일을 <em>시작</em>하고<br>마무리하는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#0B0B0B",
+  "accent": "#FF2DA8",
+  "paper": "#D4FF3F",
+  "ink": "#0B0B0B"
+ },
+ "q": [
+  {
+   "sit": "시간이 얼마 없네요,<br>여기서 마무리합시다.",
+   "gloss": "회의·일을 끝맺을 때",
+   "en": "We're out of time,<br>so let's <u></u> here.",
+   "ans": 1,
+   "key": "wrap up",
+   "opts": [
+    {
+     "v": "kick off",
+     "m": "(회의·프로젝트를) 시작하다",
+     "ex": "Let's kick off the meeting by reviewing Q3 numbers.",
+     "ko": "3분기 수치 검토로 회의를 시작합시다."
+    },
+    {
+     "v": "wrap up",
+     "m": "마무리하다",
+     "ko": "금요일까지 프로젝트를 마무리하자."
+    },
+    {
+     "v": "set up",
+     "m": "설치하다 / 설립하다",
+     "ex": "Can you help me set up the projector?",
+     "ko": "프로젝터 설치하는 것 좀 도와줄래?"
+    }
+   ],
+   "ex": [
+    "Let's wrap up the project by Friday.",
+    "금요일까지 프로젝트를 마무리하자."
+   ]
+  },
+  {
+   "sit": "자, 이제 본론으로<br>들어가 봅시다.",
+   "gloss": "본격적으로 일에 착수할 때",
+   "en": "Let's <u></u><br>business.",
+   "ans": 2,
+   "key": "get down to",
+   "opts": [
+    {
+     "v": "get around to",
+     "m": "(미루던 일을) 마침내 할 시간을 내다",
+     "ex": "I finally got around to replying to your email.",
+     "ko": "드디어 네 이메일에 답장할 시간을 냈어."
+    },
+    {
+     "v": "come down with",
+     "m": "(가벼운 병에) 걸리다",
+     "ex": "I think I'm coming down with a cold.",
+     "ko": "나 감기 걸리려나 봐."
+    },
+    {
+     "v": "get down to",
+     "m": "본론으로 들어가다, 본격 착수하다",
+     "ko": "세부 사항부터 본격적으로 시작해 보자."
+    }
+   ],
+   "ex": [
+    "Let's get down to the details.",
+    "세부 사항부터 본격적으로 시작해 보자."
+   ]
+  },
+  {
+   "sit": "대비책 좀<br>생각해 내야 해요.",
+   "gloss": "아이디어·해결책을 떠올릴 때",
+   "en": "We need to <u></u><br>a backup plan.",
+   "ans": 0,
+   "key": "came up with",
+   "opts": [
+    {
+     "v": "come up with",
+     "m": "(아이디어·해결책을) 떠올리다",
+     "ko": "그녀가 기발한 아이디어를 떠올렸어."
+    },
+    {
+     "v": "come across",
+     "m": "우연히 발견하다",
+     "ex": "I came across an old photo while cleaning.",
+     "ko": "청소하다가 오래된 사진을 우연히 발견했어."
+    },
+    {
+     "v": "come over",
+     "m": "(집에) 놀러 오다",
+     "ex": "Why don't you come over for dinner?",
+     "ko": "저녁 먹으러 우리 집에 놀러 올래?"
+    }
+   ],
+   "ex": [
+    "She came up with a brilliant idea.",
+    "그녀가 기발한 아이디어를 떠올렸어."
+   ]
+  }
+ ]
+}

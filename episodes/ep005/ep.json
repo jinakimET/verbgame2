@@ -1,0 +1,104 @@
+{
+ "no": "005",
+ "theme": "일이 되고 안 되고",
+ "coverTitle": "일이 <em>풀리고</em><br>안 풀릴 때 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#3A0F34",
+  "accent": "#C9A0A7",
+  "paper": "#F3E6E8",
+  "ink": "#3A0F34"
+ },
+ "q": [
+  {
+   "sit": "여행 계획이 막판에<br>무산됐어.",
+   "gloss": "계획·거래가 수포로 돌아갔을 때",
+   "en": "Our plans <u></u><br>at the last minute.",
+   "ans": 2,
+   "key": "fell through",
+   "opts": [
+    {
+     "v": "fall behind",
+     "m": "(진도·일정에서) 뒤처지다",
+     "ex": "If you miss class, you'll fall behind.",
+     "ko": "수업에 빠지면 진도가 뒤처질 거야."
+    },
+    {
+     "v": "fall apart",
+     "m": "산산조각 나다, 무너지다",
+     "ex": "My old sneakers are falling apart.",
+     "ko": "내 낡은 운동화가 너덜너덜해지고 있어."
+    },
+    {
+     "v": "fall through",
+     "m": "무산되다, 수포로 돌아가다",
+     "ko": "그 거래는 막판에 무산됐어."
+    }
+   ],
+   "ex": [
+    "The deal fell through at the last minute.",
+    "그 거래는 막판에 무산됐어."
+   ]
+  },
+  {
+   "sit": "아무도 못 할 거라 했는데<br>그녀가 해냈어!",
+   "gloss": "어려운 일을 결국 해냈을 때",
+   "en": "Nobody thought she<br>could <u></u> the party.",
+   "ans": 0,
+   "key": "pulled off",
+   "opts": [
+    {
+     "v": "pull off",
+     "m": "(어려운 일을) 해내다",
+     "ko": "그는 놀라운 역전극을 해냈어."
+    },
+    {
+     "v": "take off",
+     "m": "이륙하다 / (옷을) 벗다",
+     "ex": "The plane took off on time.",
+     "ko": "비행기는 정시에 이륙했어."
+    },
+    {
+     "v": "show off",
+     "m": "잘난 척하다, 뽐내다",
+     "ex": "Stop showing off your new watch!",
+     "ko": "새 시계 좀 그만 뽐내!"
+    }
+   ],
+   "ex": [
+    "He pulled off an amazing comeback.",
+    "그는 놀라운 역전극을 해냈어."
+   ]
+  },
+  {
+   "sit": "네 노력은 언젠가<br>꼭 결실을 맺을 거야.",
+   "gloss": "노력이 좋은 결과로 돌아올 때",
+   "en": "All your hard work<br>will <u></u> someday.",
+   "ans": 1,
+   "key": "paid off",
+   "opts": [
+    {
+     "v": "pay back",
+     "m": "(돈을) 갚다",
+     "ex": "I'll pay you back next Friday.",
+     "ko": "다음 주 금요일에 돈 갚을게."
+    },
+    {
+     "v": "pay off",
+     "m": "결실을 맺다 / 빚을 다 갚다",
+     "ko": "그녀의 인내가 마침내 결실을 맺었어."
+    },
+    {
+     "v": "save up",
+     "m": "돈을 모으다, 저축하다",
+     "ex": "I'm saving up for a trip to Europe.",
+     "ko": "유럽 여행 가려고 돈 모으고 있어."
+    }
+   ],
+   "ex": [
+    "Her patience finally paid off.",
+    "그녀의 인내가 마침내 결실을 맺었어."
+   ]
+  }
+ ]
+}

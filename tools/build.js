@@ -52,5 +52,5 @@ ep.q.forEach((q,i)=>{const n=i+1;
 });
 cards.push(['99-end',page(`<div class=badge>EP.${ep.no} 정리</div><div class=sum>${ep.q.map(q=>`<div class=g>${q.opts.map(o=>`<div class=r><div class=vl><span class=v>${o.v}</span><span class=m>${o.m}</span></div><div class=k>${o.ko}</div></div>`).join('')}</div>`).join('')}</div>`,1)]);
 (async()=>{const br=await chromium.launch();const pg=await br.newPage({viewport:{width:1080,height:1920}});
-for(const [n,h] of cards){const f=path.join(outDir,`${n}.html`);fs.writeFileSync(f,h);await pg.goto('file://'+f);await pg.evaluate(()=>document.fonts.ready);await pg.screenshot({path:path.join(outDir,`${n}.png`)});console.log(n)}
+for(const [n,h] of cards){const f=path.join(outDir,`${n}.html`);fs.writeFileSync(f,h);await pg.goto('file://'+f);await pg.evaluate(()=>document.fonts.ready);const w=await pg.evaluate(()=>{const e=document.querySelector('.en'),o=document.querySelector('.opts');return e&&o?o.getBoundingClientRect().top-e.getBoundingClientRect().bottom:99});if(w<40)console.warn('WARN 보기와 간격 좁음',n,Math.round(w));await pg.screenshot({path:path.join(outDir,`${n}.png`)});console.log(n)}
 await br.close()})();

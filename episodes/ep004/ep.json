@@ -1,0 +1,104 @@
+{
+ "no": "004",
+ "theme": "만남과 약속",
+ "coverTitle": "사람을 만나고<br><em>약속</em> 잡는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#4A388E",
+  "accent": "#FFBF48",
+  "paper": "#CDC6E4",
+  "ink": "#4A388E"
+ },
+ "q": [
+  {
+   "sit": "쇼핑몰에서 옛 친구를<br>우연히 마주쳤어!",
+   "gloss": "예상 못 하게 사람을 만났을 때",
+   "en": "I <u></u> an old<br>friend at the mall.",
+   "ans": 0,
+   "key": "ran into",
+   "opts": [
+    {
+     "v": "run into",
+     "m": "우연히 마주치다",
+     "ko": "지하철에서 옛 선생님을 우연히 마주쳤어."
+    },
+    {
+     "v": "get together",
+     "m": "(모여서) 만나다",
+     "ex": "Let's get together this weekend.",
+     "ko": "이번 주말에 만나자."
+    },
+    {
+     "v": "hang out",
+     "m": "어울려 놀다",
+     "ex": "We usually hang out at my place.",
+     "ko": "우리는 보통 우리 집에서 놀아."
+    }
+   ],
+   "ex": [
+    "I ran into my old teacher on the subway.",
+    "지하철에서 옛 선생님을 우연히 마주쳤어."
+   ]
+  },
+  {
+   "sit": "오랜만이다!<br>밀린 얘기 하자.",
+   "gloss": "오랜만에 만나 근황을 나눌 때",
+   "en": "Let's grab coffee<br>and <u></u>.",
+   "ans": 1,
+   "key": "catch up",
+   "opts": [
+    {
+     "v": "keep up with",
+     "m": "~을 따라가다, 뒤처지지 않다",
+     "ex": "It's hard to keep up with new trends.",
+     "ko": "새로운 트렌드를 따라가기 어려워."
+    },
+    {
+     "v": "catch up",
+     "m": "밀린 근황을 나누다",
+     "ko": "언제 점심 먹으면서 밀린 얘기 하자."
+    },
+    {
+     "v": "make up",
+     "m": "화해하다 / 지어내다",
+     "ex": "They argued, but they made up quickly.",
+     "ko": "그들은 다퉜지만 금방 화해했어."
+    }
+   ],
+   "ex": [
+    "Let's catch up over lunch sometime.",
+    "언제 점심 먹으면서 밀린 얘기 하자."
+   ]
+  },
+  {
+   "sit": "미안, 너무 피곤해서<br>오늘 약속은 빠질게.",
+   "gloss": "약속을 갑자기 빠질 때",
+   "en": "Sorry to <u></u> you<br>guys, but I'm tired.",
+   "ans": 2,
+   "key": "bailed on",
+   "opts": [
+    {
+     "v": "tag along",
+     "m": "슬쩍 따라가다",
+     "ex": "Mind if I tag along to the grocery store?",
+     "ko": "나 슈퍼 가는 데 따라가도 돼?"
+    },
+    {
+     "v": "hit up",
+     "m": "가볍게 연락하다",
+     "ex": "Hit me up when you're free this weekend!",
+     "ko": "이번 주말에 시간 되면 연락해!"
+    },
+    {
+     "v": "bail on",
+     "m": "(약속에서) 쏙 빠지다",
+     "ko": "그는 막판에 우리 약속을 펑크 냈어."
+    }
+   ],
+   "ex": [
+    "He bailed on our plans at the last minute.",
+    "그는 막판에 우리 약속을 펑크 냈어."
+   ]
+  }
+ ]
+}

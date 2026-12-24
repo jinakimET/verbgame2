@@ -1,0 +1,104 @@
+{
+ "no": "009",
+ "theme": "감정과 구어체 슬랭",
+ "coverTitle": "원어민이 <em>감정</em>을<br>말하는 방식은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#111217",
+  "accent": "#EF233C",
+  "paper": "#DFE5EB",
+  "ink": "#111217"
+ },
+ "q": [
+  {
+   "sit": "엄마가 이 난장판 보면<br>뚜껑 열릴 거야.",
+   "gloss": "분노가 폭발해 버럭 화낼 때",
+   "en": "My mom will <u></u><br>when she sees this mess.",
+   "ans": 0,
+   "key": "flipped out",
+   "opts": [
+    {
+     "v": "flip out",
+     "m": "뚜껑 열리다, 버럭 화내다",
+     "ko": "그는 청구서를 보고 뚜껑이 열렸어."
+    },
+    {
+     "v": "zone out",
+     "m": "멍때리다",
+     "ex": "Sorry, I totally zoned out.",
+     "ko": "미안, 내가 완전 멍때렸어."
+    },
+    {
+     "v": "pig out",
+     "m": "엄청나게 먹다, 폭식하다",
+     "ex": "We pigged out on tacos and ice cream last night.",
+     "ko": "어젯밤에 타코랑 아이스크림을 엄청 먹어 댔어."
+    }
+   ],
+   "ex": [
+    "He flipped out when he saw the bill.",
+    "그는 청구서를 보고 뚜껑이 열렸어."
+   ]
+  },
+  {
+   "sit": "기겁하지 마,<br>차 찌그러진 건 이미 고쳤어.",
+   "gloss": "놀라서 패닉에 빠질 때",
+   "en": "Don't <u></u>, I already<br>fixed the dent.",
+   "ans": 1,
+   "key": "freak out",
+   "opts": [
+    {
+     "v": "doze off",
+     "m": "깜빡 졸다",
+     "ex": "I dozed off during the boring lecture.",
+     "ko": "지루한 강의 중에 깜빡 졸았어."
+    },
+    {
+     "v": "freak out",
+     "m": "기겁하다, 패닉에 빠지다",
+     "ko": "기겁하지 마, 그냥 거미야."
+    },
+    {
+     "v": "rip off",
+     "m": "바가지를 씌우다",
+     "ex": "That tourist trap totally ripped us off.",
+     "ko": "그 관광지 식당이 우리한테 완전 바가지를 씌웠어."
+    }
+   ],
+   "ex": [
+    "Don't freak out, it's just a spider.",
+    "기겁하지 마, 그냥 거미야."
+   ]
+  },
+  {
+   "sit": "연설 준비를 못 해서<br>그냥 즉흥으로 할래.",
+   "gloss": "준비 없이 즉흥으로 해낼 때",
+   "en": "I didn't prepare a speech,<br>so I'll just <u></u>.",
+   "ans": 2,
+   "key": "wing it",
+   "opts": [
+    {
+     "v": "butt in",
+     "m": "(대화에) 함부로 끼어들다",
+     "ex": "Stop butting in—this doesn't concern you.",
+     "ko": "끼어들지 마, 너랑 상관없는 일이야."
+    },
+    {
+     "v": "lash out",
+     "m": "화풀이하다, 쏘아붙이다",
+     "ex": "He was stressed and lashed out at his coworkers.",
+     "ko": "그는 스트레스를 받아서 동료들에게 화풀이했어."
+    },
+    {
+     "v": "wing it",
+     "m": "준비 없이 즉흥으로 해내다",
+     "ko": "공부를 안 해서 그냥 즉흥으로 해볼래."
+    }
+   ],
+   "ex": [
+    "I didn't study, so I'll just wing it.",
+    "공부를 안 해서 그냥 즉흥으로 해볼래."
+   ]
+  }
+ ]
+}

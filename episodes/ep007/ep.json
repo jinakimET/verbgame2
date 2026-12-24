@@ -1,0 +1,104 @@
+{
+ "no": "007",
+ "theme": "줄이고 없애고 아끼기",
+ "coverTitle": "줄이고 <em>없애고</em><br>아껴두는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#1F3B2E",
+  "accent": "#CBB3E8",
+  "paper": "#E8DCC6",
+  "ink": "#1F3B2E"
+ },
+ "q": [
+  {
+   "sit": "플라스틱 쓰는 걸<br>좀 줄여야 해.",
+   "gloss": "양·횟수를 줄일 때",
+   "en": "We should <u></u><br>plastic bags.",
+   "ans": 0,
+   "key": "cut down on",
+   "opts": [
+    {
+     "v": "cut down on",
+     "m": "~의 양·횟수를 줄이다",
+     "ko": "설탕 섭취를 줄이려고 노력 중이야."
+    },
+    {
+     "v": "brush up on",
+     "m": "(녹슨 실력을) 다시 닦다",
+     "ex": "I need to brush up on my Spanish.",
+     "ko": "스페인어 실력을 다시 닦아야 해."
+    },
+    {
+     "v": "read up on",
+     "m": "자료를 찾아 읽고 공부하다",
+     "ex": "I should read up on the company before the interview.",
+     "ko": "면접 전에 그 회사에 대해 읽고 공부해 둬야겠어."
+    }
+   ],
+   "ex": [
+    "I'm trying to cut down on sugar.",
+    "설탕 섭취를 줄이려고 노력 중이야."
+   ]
+  },
+  {
+   "sit": "프린터 용지가<br>다 떨어졌어.",
+   "gloss": "재고가 바닥났을 때",
+   "en": "We've <u></u><br>printer paper.",
+   "ans": 1,
+   "key": "ran out of",
+   "opts": [
+    {
+     "v": "get rid of",
+     "m": "~을 없애다, 치우다",
+     "ex": "We need to get rid of this old sofa.",
+     "ko": "이 낡은 소파를 치워야 해."
+    },
+    {
+     "v": "run out of",
+     "m": "~이 다 떨어지다, 바닥나다",
+     "ko": "오늘 아침에 우유가 다 떨어졌어."
+    },
+    {
+     "v": "do away with",
+     "m": "~을 폐지하다, 없애다",
+     "ex": "Many companies have done away with dress codes.",
+     "ko": "많은 회사가 복장 규정을 없앴어."
+    }
+   ],
+   "ex": [
+    "We ran out of milk this morning.",
+    "오늘 아침에 우유가 다 떨어졌어."
+   ]
+  },
+  {
+   "sit": "하루 30분은 독서용으로<br>따로 떼어 둬.",
+   "gloss": "시간·돈을 따로 챙겨둘 때",
+   "en": "Try to <u></u> 30 minutes<br>a day for reading.",
+   "ans": 2,
+   "key": "set aside",
+   "opts": [
+    {
+     "v": "set off",
+     "m": "출발하다 / (경보를) 울리다",
+     "ex": "We set off early to avoid morning traffic.",
+     "ko": "아침 교통체증을 피하려고 일찍 출발했어."
+    },
+    {
+     "v": "set back",
+     "m": "지연시키다 / (비용이) 들게 하다",
+     "ex": "The repair set me back $500.",
+     "ko": "수리비로 500달러가 깨졌어."
+    },
+    {
+     "v": "set aside",
+     "m": "(시간·돈을) 따로 떼어두다",
+     "ko": "나는 매달 돈을 조금씩 따로 떼어 둬."
+    }
+   ],
+   "ex": [
+    "I set aside some money every month.",
+    "나는 매달 돈을 조금씩 따로 떼어 둬."
+   ]
+  }
+ ]
+}
