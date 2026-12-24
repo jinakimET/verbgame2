@@ -50,7 +50,7 @@ SYNTH={
     61:dict(src='#172645',base='#172645',acc='#FD550A',paper='#E3CAA5'),  # No.48
     62:dict(src='#303D5D',base='#303D5D',acc='#C1D329',paper='#F0E1CE'),  # No.49
     63:dict(src='#24508F',base='#060D17',acc='#FE6B03',paper='#A1BDD6'),  # No.50
-    64:dict(src='#61C0BF',base='#101F1F',acc='#0FA241',paper='#F8FAFC'),  # No.51
+    64:dict(src='#61C0BF',base='#101F1F',acc='#5CC07E',paper='#F8FAFC'),  # No.51
     65:dict(src='#E67622',base='#251305',acc='#C1D329',paper='#C0BFC3'),  # No.52
     66:dict(src='#046A38',base='#011109',acc='#E67622',paper='#F0E1CE'),  # No.53
     67:dict(src='#1A2841',base='#1A2841',acc='#E67442',paper='#DDE6ED'),  # No.54

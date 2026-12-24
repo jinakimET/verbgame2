@@ -1,8 +1,8 @@
 import sys; sys.path.insert(0,'.'); sys.path.insert(0,'ep')
 from newfmt import *
-import eps_b
+import eps_d
 AVAIL=BY1-BY0-150-175
-for e in eps_b.EPS:
+for e in [x for x in eps_d.EPS if x["no"]>=41]:
     SZ=None
     for sz in range(44,31,-1):
         if all(page_height(parse(t),sz)<=AVAIL for t,_ in e['pages']): SZ=sz;break

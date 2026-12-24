@@ -1,7 +1,7 @@
 import sys,os,shutil; sys.path.insert(0,'.'); sys.path.insert(0,'ep')
 from newfmt import *
-import eps_b,chips
-EPS=eps_b.EPS
+import eps_d,chips
+EPS=eps_d.EPS
 chips.audit('.')
 only=[int(x) for x in sys.argv[1:]] or None
 for e in EPS:
