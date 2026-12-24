@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>구동사 3문제 도전</title>
+<meta name="claude:search" content="구동사 3택 퀴즈. 한글 상황을 보고 영어 문장의 빈칸에 들어갈 구동사를 세 보기 중에서 고르는 1분짜리 모바일 학습 게임이다. 3초 모드, 틀린 문제 다시 풀기, 스토리용 결과 이미지가 있다. 짙은 초록 바탕에 초록 병아리가 나온다. Phrasal verb quiz for Korean learners.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+/*FONTS*/
+:root{color-scheme:dark;--bg:#17411B;--accent:#ECF665;--paper:#F4F8CF;--ink:#17411B}
+*{box-sizing:border-box;min-width:0;margin:0}
+html,body{height:100%}
+body{background:var(--bg);color:#fff;font:600 16px/1.5 PL,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;word-break:keep-all;overflow-x:clip}
+main{max-width:480px;min-height:100%;margin:auto;padding:20px 20px max(20px,env(safe-area-inset-bottom));display:flex;flex-direction:column}
+h1,h2{font-family:NB,PL,sans-serif;font-weight:400;line-height:1.25;white-space:pre-line;outline:0}
+h1{font-size:clamp(40px,12vw,52px);line-height:1.18}
+h2{font-size:clamp(28px,8.6vw,38px)}
+button{font:800 18px/1.3 PL,sans-serif;color:inherit;border:0;border-radius:18px;min-height:56px;padding:12px 18px;cursor:pointer;width:100%;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.go{background:var(--accent);color:var(--ink)}
+.line{background:none;box-shadow:inset 0 0 0 2px var(--accent);color:var(--accent)}
+.theme{color:var(--accent);margin-top:12px}
+.chick{display:block;margin:auto;width:min(82%,46vh);height:auto}
+.stack{display:grid;gap:12px}
+.hint{text-align:center;font-size:14px;opacity:.85}
+.top{display:flex;align-items:center;gap:8px;margin-bottom:26px}
+.top i{flex:1;height:8px;border-radius:4px;background:#ffffff2e}
+.top i.now{background:#ffffff99}.top i.ok{background:var(--accent)}.top i.no{background:#FF9B8A}
+.en{font:400 clamp(23px,6.6vw,28px)/1.55 PF,sans-serif;margin:20px 0 24px}
+.gap{display:inline-block;width:4.2em;border-bottom:4px solid var(--accent)}
+.en mark{background:var(--accent);color:var(--ink);border-radius:8px;padding:0 .28em}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;gap:14px;text-align:left;background:var(--paper);color:var(--ink);padding:10px 14px;min-height:64px}
+.opt b{flex:none;width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--accent);font:400 19px/36px PF,sans-serif;text-align:center}
+.opt span{font:400 23px/1.2 PF,sans-serif}
+.opt small{display:block;font:600 14px/1.4 PL,sans-serif;margin-top:3px}
+.opt:disabled{cursor:default;opacity:1}
+.opt.dim{background:none;color:#fff;box-shadow:inset 0 0 0 2px #ffffff40}
+.opt.ok{background:var(--accent)}
+.opt.no{background:#FFD3CB;color:#4d120a}.opt.no b{background:#4d120a;color:#FFD3CB}
+.say{margin:18px 0}.say strong{display:block;font-size:20px;font-weight:800;color:var(--accent)}.say.miss strong{color:#FFB9AD}
+.foot{margin-top:auto;position:sticky;bottom:0;background:var(--bg);padding-top:10px;padding-bottom:max(8px,env(safe-area-inset-bottom))}
+.bar{height:10px;border-radius:5px;background:#ffffff2e;overflow:hidden;margin-bottom:12px}
+.bar i{display:block;height:100%;background:var(--accent);transform-origin:left;animation:run 3s linear forwards}
+@keyframes run{to{transform:scaleX(0)}}
+.res{display:grid;grid-template-columns:1fr 42%;align-items:center}
+.score{font:400 76px/1 PF,sans-serif;color:var(--accent);margin-bottom:10px}
+.res img{width:100%;height:auto}
+.res h2{font-size:clamp(24px,7vw,31px)}
+.list{list-style:none;padding:0;margin:18px 0 22px;background:var(--paper);color:var(--ink);border-radius:20px;padding:4px 18px}
+.list li{padding:13px 0}.list li+li{border-top:1px solid #17411b30}
+.list b{font:400 21px/1.3 PF,sans-serif;margin-right:8px}
+.list p{font-size:15px;font-weight:400}
+.list em{font-style:normal;font-size:13px;font-weight:800;background:#FFD3CB;color:#4d120a;border-radius:9px;padding:2px 8px;margin-left:6px;white-space:nowrap}
+.shot{display:block;width:min(100%,46vh);margin:0 auto 14px;border-radius:18px;box-shadow:0 0 0 2px #ffffff40;-webkit-touch-callout:default}
+@media(prefers-reduced-motion:no-preference){.pop{animation:pop .3s ease-out}@keyframes pop{from{transform:scale(.92)}}}
+</style></head><body><main id="app"></main>
+<script>
+{
+const SETS=/*SETS*/;
+const CHICK="/*CHICK*/";
+const app=document.getElementById('app'),$=s=>app.querySelector(s);
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// 주소 끝의 #001 같은 번호로 세트를 바로 연다
+const pick=()=>SETS.find(s=>s.no===location.hash.slice(1))||SETS[0];
+let set,order,at,got,fast,timer;
+const show=html=>{clearTimeout(timer);app.innerHTML=html;scrollTo(0,0);$('h1,h2')?.focus({preventScroll:true})};
+
+function home(){
+  set=pick();
+  for(const k in set.palette)document.documentElement.style.setProperty('--'+k,set.palette[k]);
+  show(`<h1 tabindex="-1">이 상황,\n영어로 뭐라고 할까?</h1><p class="theme">구동사 3문제 · ${esc(set.theme)}</p>
+  <img class="chick" src="${CHICK}" width="500" height="540" alt="초록 병아리">
+  <div class="stack"><button class="go" id="start">도전하기</button><button class="line" id="fast">3초 모드로 도전하기</button>
+  <p class="hint">3초 모드는 보기를 연 뒤 3초 안에 골라요</p></div>`);
+  $('#start').onclick=()=>begin(false);$('#fast').onclick=()=>begin(true);
+}
+function begin(f,only){fast=f;order=only||set.q.map((_,i)=>i);at=0;got=[];ask()}
+const dots=()=>`<div class="top" role="img" aria-label="${order.length}문제 중 ${at+1}번째">${order.map((_,i)=>`<i class="${i<got.length?(got[i]?'ok':'no'):i===at?'now':''}"></i>`).join('')}</div>`;
+const line=(q,fill)=>esc(q.en).replace('___',fill?`<mark>${esc(q.opts[q.ans][0])}</mark>`:'<span class="gap" role="img" aria-label="빈칸"></span>');
+
+function ask(){
+  const q=set.q[order[at]];
+  show(`${dots()}<h2 tabindex="-1">${esc(q.sit)}</h2><p class="en" lang="en">${line(q)}</p><div id="area"></div><div id="say" aria-live="polite"></div><div class="foot" id="foot" hidden></div>`);
+  if(fast){$('#area').innerHTML='<button class="go" id="open">보기 열기</button>';$('#open').onclick=()=>open(q)}
+  else open(q);
+}
+function open(q){
+  $('#area').innerHTML=(fast?'<div class="bar"><i></i></div>':'')+`<div class="opts">${q.opts.map((o,i)=>`<button class="opt" data-i="${i}"><b>${'ABC'[i]}</b><span lang="en">${esc(o[0])}</span></button>`).join('')}</div>`;
+  app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>answer(q,+b.dataset.i));
+  if(fast)timer=setTimeout(()=>answer(q,-1),3000);
+}
+function answer(q,i){
+  if(got.length>at)return;
+  clearTimeout(timer);$('.bar')?.remove();
+  const ok=i===q.ans;got.push(ok);
+  $('.top').outerHTML=dots();
+  $('.en').innerHTML=line(q,true);
+  app.querySelectorAll('.opt').forEach((b,n)=>{b.disabled=true;b.classList.add(n===q.ans?'ok':n===i?'no':'dim');
+    b.querySelector('span').insertAdjacentHTML('beforeend',`<small lang="ko">${esc(q.opts[n][1])}</small>`)});
+  $('.opt.ok').classList.add('pop');
+  $('#say').innerHTML=`<div class="say ${ok?'':'miss'}"><strong>${ok?'맞았어요!':i<0?'시간이 다 됐어요':'아쉬워요'}</strong>${esc(q.tip)}</div>`;
+  const last=at===order.length-1;
+  $('#foot').hidden=false;$('#foot').innerHTML=`<button class="go" id="next">${last?'결과 보기':'다음 문제'}</button>`;
+  $('#next').onclick=()=>{if(last)result();else{at++;ask()}};
+}
+function verdict(){
+  const n=got.filter(Boolean).length,t=got.length;
+  return [n,t,n===t?'완벽해요!\n이제 써먹을 차례':n?'거의 다 왔어요!\n한 번만 더':'괜찮아요,\n지금 배우면 돼요'];
+}
+function result(){
+  const [n,t,msg]=verdict(),miss=order.filter((_,i)=>!got[i]);
+  show(`<div class="res"><div><p class="score">${n}/${t}</p><h2 tabindex="-1">${msg}</h2></div><img src="${CHICK}" width="500" height="540" alt=""></div>
+  <ul class="list">${order.map((k,i)=>{const q=set.q[k];return `<li><b lang="en">${esc(q.base)}</b>${esc(q.mean)}${got[i]?'':'<em>다시 보기</em>'}<p lang="en">${esc(q.en.replace('___',q.opts[q.ans][0]))}</p></li>`}).join('')}</ul>
+  <div class="stack">${miss.length?'<button class="go" id="again">틀린 문제만 다시 풀기</button>':''}
+  <button class="${miss.length?'line':'go'}" id="story">스토리용 결과 이미지 만들기</button><button class="line" id="home">처음으로</button></div>`);
+  if(miss.length)$('#again').onclick=()=>begin(fast,miss);
+  $('#story').onclick=()=>story().catch(()=>{$('#story').textContent='이미지를 만들지 못했어요. 다시 눌러 주세요'});$('#home').onclick=home;
+}
+async function story(){
+  const [n,t,msg]=verdict(),p=set.palette,c=document.createElement('canvas'),x=c.getContext('2d');
+  c.width=1080;c.height=1920;
+  const img=new Image();img.src=CHICK;
+  await Promise.all([img.decode(),document.fonts.load('100px NB','가'),document.fonts.load('100px PF','a'),document.fonts.load('800 40px PL','가')]);
+  x.fillStyle=p.bg;x.fillRect(0,0,1080,1920);
+  // 글자는 가운데 3:4 영역(y 240~1680) 안에만 둔다
+  x.fillStyle=p.accent;x.font='600 44px PL';x.fillText('구동사 3문제 도전',80,330);
+  x.font='270px PF';x.fillText(n+'/'+t,66,600);
+  x.fillStyle='#fff';x.font='96px NB';msg.split('\n').forEach((l,i)=>x.fillText(l,80,740+i*122));
+  x.drawImage(img,590,300,430,464);
+  x.fillStyle=p.paper;x.beginPath();x.rect(80,950,920,order.length*170+30);x.fill();
+  order.forEach((k,i)=>{const q=set.q[k],y=1040+i*170;
+    x.fillStyle=p.ink;x.font='62px PF';x.fillText(q.base,125,y);
+    x.font='600 38px PL';x.fillText(q.mean,125,y+58);
+    x.textAlign='right';x.font='800 38px PL';x.fillText(got[i]?'맞힘':'다시 보기',955,y);x.textAlign='left'});
+  x.fillStyle=p.accent;x.font='800 48px PL';x.fillText('너도 3문제 풀어 볼래?',80,1630);
+  const url=c.toDataURL('image/png');
+  show(`<h2 tabindex="-1" style="margin-bottom:14px">이미지를 길게 눌러 저장하세요</h2><img class="shot" src="${url}" alt="결과 ${n}/${t}"><div class="stack"><button class="line" id="back">결과로 돌아가기</button></div>`);
+  $('#back').onclick=result;
+}
+addEventListener('hashchange',home);
+home();
+}
+</script></body></html>

@@ -1,0 +1,15 @@
+[
+ {"no":"001","theme":"같은 동사, 다른 전치사",
+  "palette":{"bg":"#17411B","accent":"#ECF665","paper":"#F4F8CF","ink":"#17411B"},
+  "q":[
+   {"sit":"월급이 너무 적어서\n그 일자리 거절했어.","en":"I ___ the job because the pay was too low.","ans":1,"base":"turn down","mean":"거절하다",
+    "tip":"소리를 줄일 때 쓰는 turn down이 제안 앞에서는 ‘거절하다’가 돼요.",
+    "opts":[["turned up","나타나다, 소리를 키우다"],["turned down","거절하다, 소리를 줄이다"],["turned off","전원을 끄다"]]},
+   {"sit":"치과 가는 걸\n계속 미루고 있어.","en":"I keep ___ going to the dentist.","ans":0,"base":"put off","mean":"미루다",
+    "tip":"put off 뒤에 동사가 오면 going처럼 -ing를 붙여요.",
+    "opts":[["putting off","미루다"],["putting on","입다, 바르다"],["putting away","제자리에 치우다"]]},
+   {"sit":"수업 중에 누구 휴대폰이\n갑자기 울렸어.","en":"Someone’s phone ___ in the middle of class.","ans":2,"base":"go off","mean":"(알람·벨이) 울리다",
+    "tip":"off라서 ‘꺼지다’ 같지만, 알람이나 벨은 go off 하면 울리는 거예요.",
+    "opts":[["went on","계속되다"],["went out","외출하다, 불이 꺼지다"],["went off","(알람·벨이) 울리다"]]}
+  ]}
+]
