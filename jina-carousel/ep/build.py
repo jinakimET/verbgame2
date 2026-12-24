@@ -8,6 +8,7 @@ for e in EPS:
     if only and e['no'] not in only: continue
     e['theme']=chips.theme(chips.MAP[e['no']]); e['theme']['soft']=e['theme']['soft']
     th=Theme(base=e['theme']['base'],blobs=e['theme']['blobs'],acc=e['theme']['acc'],acc_txt=e['theme']['acc_txt'],soft=e['theme']['soft'],dim=0.5)
+    if 'paper' in e['theme']: th.paper=e['theme']['paper']; th.ink=e['theme']['ink']
     NO=f"No.{e['no']}"
     cover=[Card([Pill(f"{NO} · {e['area']}"),Gap(20),Head(e['head'],size=100),Gap(10),
       Text(e['sub'],46,bold=True,lh=1.45),Gap(24),Stamp(e['stamp'],34 if len(e['stamp'])>16 else 38),Gap(16),

@@ -64,7 +64,7 @@ def make(th,NO,TOPIC,OUT,cover,words,PAGES,HL,CHIP='수능 빈출 배경지식')
     for idx,(txt,foot) in enumerate(PAGES,1):
         paras=parse(txt)
         im=bg(th,idx+1); chrome(im,idx+1); d=ImageDraw.Draw(im)
-        d.rounded_rectangle((BX0,BY0,BX1,BY1),22,fill=CREAM)
+        d.rounded_rectangle((BX0,BY0,BX1,BY1),22,fill=getattr(th,'paper',CREAM))
         fh=SF(26); head=f'영어지문 세계관 · {TOPIC}'; d.text((BX0+(BX1-BX0-tl(head,fh))/2,BY0+40),head,font=fh,fill=GREY)
         d.line((BX0+PADX,BY0+100,BX1-PADX,BY0+100),fill='#D9D1C2',width=2)
         sz=SZ; f=SF(sz); lh=int(sz*1.85); bb=d.textbbox((0,0),'가',font=f); gt,gb=bb[1],bb[3]; pad=int(sz*0.12)
@@ -90,7 +90,7 @@ def make(th,NO,TOPIC,OUT,cover,words,PAGES,HL,CHIP='수능 빈출 배경지식')
                         d.rounded_rectangle((xs[k]-4,y+gt-pad,ends[j]+4,y+gb+pad),6,fill=HL); k=j+1
                     else: k+=1
                 for k,(u,h) in enumerate(ln):
-                    if u!=' ': d.text((xs[k],y),u,font=f,fill=INK)
+                    if u!=' ': d.text((xs[k],y),u,font=f,fill=getattr(th,'ink',INK))
                 y+=lh
             if i<len(paras)-1: y+=int(sz*0.6)
         if foot:
