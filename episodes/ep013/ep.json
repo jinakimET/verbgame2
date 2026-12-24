@@ -1,0 +1,104 @@
+{
+ "no": "013",
+ "theme": "식사와 요리",
+ "coverTitle": "먹고 <em>만들고</em><br>외식하는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#264653",
+  "accent": "#E9C46A",
+  "paper": "#F1FAEE",
+  "ink": "#264653"
+ },
+ "q": [
+  {
+   "sit": "오늘 저녁은 집밥 말고<br>밖에서 먹자!",
+   "gloss": "집이 아니라 식당에서 먹을 때",
+   "en": "Let's <u></u> tonight.<br>I'm tired of cooking.",
+   "ans": 1,
+   "key": "eat out",
+   "opts": [
+    {
+     "v": "eat up",
+     "m": "다 먹어치우다",
+     "ex": "Eat up your vegetables, kids!",
+     "ko": "얘들아, 채소 다 먹어!"
+    },
+    {
+     "v": "eat out",
+     "m": "외식하다",
+     "ko": "우리는 거의 매주 금요일 밤에 외식해."
+    },
+    {
+     "v": "fill up",
+     "m": "가득 채우다",
+     "ex": "I need to fill up the gas tank.",
+     "ko": "주유를 가득 해야 해."
+    }
+   ],
+   "ex": [
+    "We eat out almost every Friday night.",
+    "우리는 거의 매주 금요일 밤에 외식해."
+   ]
+  },
+  {
+   "sit": "배고픈데 빨리 되는 걸로<br>뚝딱 만들어줄래?",
+   "gloss": "재료로 요리를 금방 만들어낼 때",
+   "en": "Can you <u></u><br>something quick?",
+   "ans": 0,
+   "key": "whipped up",
+   "opts": [
+    {
+     "v": "whip up",
+     "m": "뚝딱 만들어내다",
+     "ko": "그녀는 20분 만에 맛있는 저녁을 뚝딱 만들었어."
+    },
+    {
+     "v": "wash up",
+     "m": "(손·설거지를) 씻다",
+     "ex": "Wash up before dinner, please.",
+     "ko": "저녁 먹기 전에 손 씻어."
+    },
+    {
+     "v": "mix up",
+     "m": "(둘을) 헷갈리다",
+     "ex": "I always mix up their names.",
+     "ko": "나는 늘 그들의 이름을 헷갈려."
+    }
+   ],
+   "ex": [
+    "She whipped up a delicious dinner in 20 minutes.",
+    "그녀는 20분 만에 맛있는 저녁을 뚝딱 만들었어."
+   ]
+  },
+  {
+   "sit": "음식 나왔다!<br>식기 전에 어서 먹자.",
+   "gloss": "음식을 먹기 시작하라고 권할 때",
+   "en": "Dinner's ready.<br>Everyone, <u></u>!",
+   "ans": 2,
+   "key": "dig in",
+   "opts": [
+    {
+     "v": "dig up",
+     "m": "파내다, 캐내다",
+     "ex": "The dog dug up a bone in the yard.",
+     "ko": "개가 마당에서 뼈를 파냈어."
+    },
+    {
+     "v": "drop in",
+     "m": "불쑥 들르다",
+     "ex": "Feel free to drop in anytime.",
+     "ko": "언제든 편하게 들러."
+    },
+    {
+     "v": "dig in",
+     "m": "(음식을) 먹기 시작하다",
+     "ko": "음식 냄새 좋다. 먹자!"
+    }
+   ],
+   "ex": [
+    "The food smells great. Let's dig in!",
+    "음식 냄새 좋다. 먹자!"
+   ]
+  }
+ ]
+}

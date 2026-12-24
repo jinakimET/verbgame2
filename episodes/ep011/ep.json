@@ -1,0 +1,104 @@
+{
+ "no": "011",
+ "theme": "집안일과 살림",
+ "coverTitle": "집안일·살림에서<br><em>쓰는</em> 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#14213D",
+  "accent": "#FCA311",
+  "paper": "#E5E5E5",
+  "ink": "#14213D"
+ },
+ "q": [
+  {
+   "sit": "방 좀 치워!<br>발 디딜 틈이 없잖아.",
+   "gloss": "어지른 곳을 정리해 치울 때",
+   "en": "Please <u></u> your<br>room right now.",
+   "ans": 0,
+   "key": "clean up",
+   "opts": [
+    {
+     "v": "clean up",
+     "m": "깨끗이 치우다",
+     "ko": "손님 오기 전에 주방부터 치우자."
+    },
+    {
+     "v": "pick out",
+     "m": "(여럿 중에) 고르다",
+     "ex": "She picked out a blue dress for the party.",
+     "ko": "그녀는 파티에 입을 파란 드레스를 골랐어."
+    },
+    {
+     "v": "turn out",
+     "m": "(결과가) ~로 드러나다",
+     "ex": "The trip turned out better than expected.",
+     "ko": "여행은 예상보다 훨씬 좋게 끝났어."
+    }
+   ],
+   "ex": [
+    "Let's clean up the kitchen before guests arrive.",
+    "손님 오기 전에 주방부터 치우자."
+   ]
+  },
+  {
+   "sit": "나가는 김에<br>쓰레기도 좀 버려줘.",
+   "gloss": "쓰레기를 집 밖으로 내놓을 때",
+   "en": "Can you <u></u><br>the trash?",
+   "ans": 1,
+   "key": "take out",
+   "opts": [
+    {
+     "v": "take over",
+     "m": "(일·자리를) 넘겨받다",
+     "ex": "She took over the project last month.",
+     "ko": "그녀는 지난달에 그 프로젝트를 넘겨받았어."
+    },
+    {
+     "v": "take out",
+     "m": "(밖으로) 내놓다, 꺼내다",
+     "ko": "나는 화요일 밤마다 쓰레기를 내놓아."
+    },
+    {
+     "v": "take after",
+     "m": "(가족을) 닮다",
+     "ex": "He really takes after his father.",
+     "ko": "그는 아버지를 정말 닮았어."
+    }
+   ],
+   "ex": [
+    "I always take out the trash on Tuesday nights.",
+    "나는 화요일 밤마다 쓰레기를 내놓아."
+   ]
+  },
+  {
+   "sit": "태풍 오기 전에<br>먹을 것 좀 쟁여두자.",
+   "gloss": "필요한 물건을 넉넉히 사둘 때",
+   "en": "Let's <u></u> snacks<br>before the storm.",
+   "ans": 2,
+   "key": "stocked up on",
+   "opts": [
+    {
+     "v": "dress up",
+     "m": "(격식 있게) 차려입다",
+     "ex": "We have to dress up for the wedding.",
+     "ko": "결혼식이라 차려입어야 해."
+    },
+    {
+     "v": "cut off",
+     "m": "(공급을) 끊다",
+     "ex": "They cut off our electricity yesterday.",
+     "ko": "어제 우리 집 전기가 끊겼어."
+    },
+    {
+     "v": "stock up on",
+     "m": "~을 넉넉히 쟁여두다",
+     "ko": "우리는 물과 통조림을 넉넉히 사뒀어."
+    }
+   ],
+   "ex": [
+    "We stocked up on water and canned food.",
+    "우리는 물과 통조림을 넉넉히 사뒀어."
+   ]
+  }
+ ]
+}

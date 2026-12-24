@@ -1,0 +1,104 @@
+{
+ "no": "014",
+ "theme": "기분과 감정",
+ "coverTitle": "기분과 <em>감정</em>을<br>말하는 법은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#3D1C02",
+  "accent": "#F7B267",
+  "paper": "#FFF1E0",
+  "ink": "#3D1C02"
+ },
+ "q": [
+  {
+   "sit": "기운 좀 내!<br>곧 나아질 거야.",
+   "gloss": "우울한 사람을 위로할 때",
+   "en": "Hey, <u></u>!<br>It'll get better.",
+   "ans": 0,
+   "key": "Cheer up",
+   "opts": [
+    {
+     "v": "cheer up",
+     "m": "기운을 내다",
+     "ko": "기운 내! 내일은 새로운 날이야."
+    },
+    {
+     "v": "step up",
+     "m": "더 분발하다",
+     "ex": "We need you to step up this season.",
+     "ko": "이번 시즌엔 네가 더 분발해야 해."
+    },
+    {
+     "v": "show up",
+     "m": "나타나다",
+     "ex": "He didn't show up for the meeting.",
+     "ko": "그는 회의에 나타나지 않았어."
+    }
+   ],
+   "ex": [
+    "Cheer up! Tomorrow is a new day.",
+    "기운 내! 내일은 새로운 날이야."
+   ]
+  },
+  {
+   "sit": "부모님을 실망시키고<br>싶지 않아.",
+   "gloss": "기대한 사람을 실망시킬 때",
+   "en": "I don't want to <u></u><br>my parents.",
+   "ans": 1,
+   "key": "let you down",
+   "opts": [
+    {
+     "v": "put down",
+     "m": "내려놓다 / 깎아내리다",
+     "ex": "Don't put down other people's dreams.",
+     "ko": "다른 사람의 꿈을 깎아내리지 마."
+    },
+    {
+     "v": "let down",
+     "m": "실망시키다",
+     "ko": "실망시켜서 미안해."
+    },
+    {
+     "v": "break down",
+     "m": "고장 나다 / 무너지다",
+     "ex": "My car broke down on the highway.",
+     "ko": "내 차가 고속도로에서 고장 났어."
+    }
+   ],
+   "ex": [
+    "I'm sorry I let you down.",
+    "실망시켜서 미안해."
+   ]
+  },
+  {
+   "sit": "이 영화만 보면<br>꼭 눈물이 고여.",
+   "gloss": "눈에 눈물이 그렁그렁해질 때",
+   "en": "I <u></u> every time<br>I watch this movie.",
+   "ans": 2,
+   "key": "tear up",
+   "opts": [
+    {
+     "v": "break up",
+     "m": "헤어지다",
+     "ex": "They broke up after two years.",
+     "ko": "그들은 2년 만에 헤어졌어."
+    },
+    {
+     "v": "tear down",
+     "m": "(건물을) 헐다",
+     "ex": "They tore down the old stadium.",
+     "ko": "그들은 낡은 경기장을 헐었어."
+    },
+    {
+     "v": "tear up",
+     "m": "눈물이 글썽이다",
+     "ko": "그 노래만 들으면 눈물이 그렁그렁해져."
+    }
+   ],
+   "ex": [
+    "My eyes tear up whenever I hear that song.",
+    "그 노래만 들으면 눈물이 그렁그렁해져."
+   ]
+  }
+ ]
+}

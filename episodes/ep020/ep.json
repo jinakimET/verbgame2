@@ -1,0 +1,104 @@
+{
+ "no": "020",
+ "theme": "사과와 책임",
+ "coverTitle": "사과하고 <em>책임</em>지는<br>말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#212F45",
+  "accent": "#F4A261",
+  "paper": "#EAE2B7",
+  "ink": "#212F45"
+ },
+ "q": [
+  {
+   "sit": "늦어서 미안해.<br>내가 만회할게.",
+   "gloss": "잘못을 보상해 만회할 때",
+   "en": "Let me <u></u><br>being late.",
+   "ans": 0,
+   "key": "make up for",
+   "opts": [
+    {
+     "v": "make up for",
+     "m": "~을 만회하다",
+     "ko": "그는 생일을 잊은 걸 만회하려고 꽃을 샀어."
+    },
+    {
+     "v": "make out",
+     "m": "알아보다 / 이해하다",
+     "ex": "I can't make out what he's saying.",
+     "ko": "그가 뭐라고 하는지 알아들을 수가 없어."
+    },
+    {
+     "v": "make into",
+     "m": "~로 만들다",
+     "ex": "They made the barn into a studio.",
+     "ko": "그들은 헛간을 스튜디오로 만들었어."
+    }
+   ],
+   "ex": [
+    "He bought flowers to make up for forgetting her birthday.",
+    "그는 생일을 잊은 걸 만회하려고 꽃을 샀어."
+   ]
+  },
+  {
+   "sit": "그는 자기 실수를<br>솔직히 인정했어.",
+   "gloss": "잘못을 숨기지 않고 털어놓을 때",
+   "en": "He <u></u> his mistake<br>right away.",
+   "ans": 1,
+   "key": "owned up to",
+   "opts": [
+    {
+     "v": "cover up",
+     "m": "(잘못을) 은폐하다",
+     "ex": "They tried to cover up the scandal.",
+     "ko": "그들은 스캔들을 덮으려 했어."
+    },
+    {
+     "v": "own up to",
+     "m": "~을 솔직히 인정하다",
+     "ko": "그녀는 꽃병을 깼다고 털어놨어."
+    },
+    {
+     "v": "give away",
+     "m": "(비밀을) 누설하다 / 거저 주다",
+     "ex": "Don't give away the ending!",
+     "ko": "결말 말하지 마!"
+    }
+   ],
+   "ex": [
+    "She owned up to breaking the vase.",
+    "그녀는 꽃병을 깼다고 털어놨어."
+   ]
+  },
+  {
+   "sit": "그는 뭐든 하고도<br>무사히 넘어갈 줄 알아.",
+   "gloss": "잘못하고도 벌을 피할 때",
+   "en": "He thinks he can <u></u><br>anything.",
+   "ans": 2,
+   "key": "get away with",
+   "opts": [
+    {
+     "v": "go through with",
+     "m": "(결심한 일을) 끝까지 해내다",
+     "ex": "I can't go through with the surgery.",
+     "ko": "그 수술은 끝까지 못 하겠어."
+    },
+    {
+     "v": "run away with",
+     "m": "~을 가지고 달아나다",
+     "ex": "The thief ran away with her bag.",
+     "ko": "도둑이 그녀의 가방을 가지고 달아났어."
+    },
+    {
+     "v": "get away with",
+     "m": "(벌 없이) 넘어가다",
+     "ko": "거짓말하고 계속 무사히 넘어갈 순 없어."
+    }
+   ],
+   "ex": [
+    "You can't get away with lying forever.",
+    "거짓말하고 계속 무사히 넘어갈 순 없어."
+   ]
+  }
+ ]
+}

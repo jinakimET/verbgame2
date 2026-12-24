@@ -1,0 +1,104 @@
+{
+ "no": "017",
+ "theme": "사이 좋고 틀어지고",
+ "coverTitle": "사이가 <em>좋고</em><br>틀어질 때 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#1B4332",
+  "accent": "#F9C74F",
+  "paper": "#D8F3DC",
+  "ink": "#1B4332"
+ },
+ "q": [
+  {
+   "sit": "새 룸메이트랑은<br>잘 지내?",
+   "gloss": "사람과 별 탈 없이 지낼 때",
+   "en": "Do you <u></u><br>your new roommate?",
+   "ans": 0,
+   "key": "get along with",
+   "opts": [
+    {
+     "v": "get along with",
+     "m": "~와 잘 지내다",
+     "ko": "나는 모든 동료와 잘 지내."
+    },
+    {
+     "v": "get back at",
+     "m": "~에게 앙갚음하다",
+     "ex": "He wants to get back at his rival.",
+     "ko": "그는 라이벌에게 앙갚음하고 싶어 해."
+    },
+    {
+     "v": "go along with",
+     "m": "~에 동조하다",
+     "ex": "I'll go along with your plan.",
+     "ko": "네 계획에 따를게."
+    }
+   ],
+   "ex": [
+    "I get along with all my coworkers.",
+    "나는 모든 동료와 잘 지내."
+   ]
+  },
+  {
+   "sit": "지난달에 제일 친한 친구랑<br>사이가 틀어졌어.",
+   "gloss": "다투고 사이가 멀어질 때",
+   "en": "I <u></u> my best friend<br>last month.",
+   "ans": 1,
+   "key": "fell out with",
+   "opts": [
+    {
+     "v": "fall for",
+     "m": "~에 반하다 / 속아 넘어가다",
+     "ex": "He fell for the scam right away.",
+     "ko": "그는 사기에 금방 속아 넘어갔어."
+    },
+    {
+     "v": "fall out with",
+     "m": "~와 사이가 틀어지다",
+     "ko": "그녀는 돈 문제로 언니와 사이가 틀어졌어."
+    },
+    {
+     "v": "fall over",
+     "m": "넘어지다",
+     "ex": "The little boy fell over and cried.",
+     "ko": "꼬마가 넘어져서 울었어."
+    }
+   ],
+   "ex": [
+    "She fell out with her sister over money.",
+    "그녀는 돈 문제로 언니와 사이가 틀어졌어."
+   ]
+  },
+  {
+   "sit": "별것도 아닌 일로<br>나한테 버럭 화를 냈어.",
+   "gloss": "갑자기 크게 화를 터뜨릴 때",
+   "en": "He <u></u> me<br>over nothing.",
+   "ans": 2,
+   "key": "blew up at",
+   "opts": [
+    {
+     "v": "blow out",
+     "m": "(불어서) 끄다",
+     "ex": "Make a wish and blow out the candles.",
+     "ko": "소원 빌고 초를 불어서 꺼."
+    },
+    {
+     "v": "blow over",
+     "m": "(소동이) 잠잠해지다",
+     "ex": "Don't worry, this will blow over soon.",
+     "ko": "걱정 마, 곧 잠잠해질 거야."
+    },
+    {
+     "v": "blow up at",
+     "m": "~에게 버럭 화내다",
+     "ko": "그녀는 내가 늦었다고 나한테 버럭 화를 냈어."
+    }
+   ],
+   "ex": [
+    "She blew up at me for being late.",
+    "그녀는 내가 늦었다고 나한테 버럭 화를 냈어."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "no": "019",
+ "theme": "거절과 물러서기",
+ "coverTitle": "정중히 <em>거절</em>하고<br>물러나는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#03045E",
+  "accent": "#90E0EF",
+  "paper": "#CAF0F8",
+  "ink": "#03045E"
+ },
+ "q": [
+  {
+   "sit": "고맙지만 디저트는<br>괜찮아요.",
+   "gloss": "제안을 가볍게 사양할 때",
+   "en": "Thanks, but I'll<br><u></u> this one.",
+   "ans": 0,
+   "key": "pass on",
+   "opts": [
+    {
+     "v": "pass on",
+     "m": "(제안을) 사양하다, 패스하다",
+     "ko": "오늘 밤엔 디저트는 괜찮아."
+    },
+    {
+     "v": "go for",
+     "m": "~을 택하다",
+     "ex": "I'll go for the chicken salad.",
+     "ko": "나는 치킨 샐러드로 할래."
+    },
+    {
+     "v": "hand in",
+     "m": "제출하다",
+     "ex": "Please hand in your essays by Friday.",
+     "ko": "금요일까지 에세이를 제출하세요."
+    }
+   ],
+   "ex": [
+    "I think I'll pass on dessert tonight.",
+    "오늘 밤엔 디저트는 괜찮아."
+   ]
+  },
+  {
+   "sit": "계약하기로 해놓고<br>막판에 발을 뺐어.",
+   "gloss": "하기로 한 일에서 빠질 때",
+   "en": "He <u></u> of the deal<br>at the last minute.",
+   "ans": 1,
+   "key": "backed out of",
+   "opts": [
+    {
+     "v": "break in",
+     "m": "(몰래) 침입하다",
+     "ex": "Someone broke in while we were away.",
+     "ko": "우리가 없는 동안 누가 침입했어."
+    },
+    {
+     "v": "back out of",
+     "m": "~에서 발을 빼다",
+     "ko": "그녀는 막판에 여행에서 빠졌어."
+    },
+    {
+     "v": "check out",
+     "m": "(호텔에서) 퇴실하다 / 확인하다",
+     "ex": "Let's check out that new cafe.",
+     "ko": "저 새 카페 한번 가보자."
+    }
+   ],
+   "ex": [
+    "She backed out of the trip at the last minute.",
+    "그녀는 막판에 여행에서 빠졌어."
+   ]
+  },
+  {
+   "sit": "내 걱정을 그냥<br>대수롭지 않게 넘겼어.",
+   "gloss": "남의 말을 하찮게 일축할 때",
+   "en": "She just <u></u><br>my concerns.",
+   "ans": 2,
+   "key": "brushed off",
+   "opts": [
+    {
+     "v": "brush up",
+     "m": "(실력을) 다시 갈고닦다",
+     "ex": "I need to brush up my French.",
+     "ko": "프랑스어 실력을 다시 갈고닦아야 해."
+    },
+    {
+     "v": "cut in",
+     "m": "끼어들다",
+     "ex": "Sorry to cut in, but I have a question.",
+     "ko": "끼어들어서 미안한데 질문이 있어."
+    },
+    {
+     "v": "brush off",
+     "m": "(말을) 일축하다, 무시하다",
+     "ko": "그는 웃으며 비판을 대수롭지 않게 넘겼어."
+    }
+   ],
+   "ex": [
+    "He brushed off the criticism with a smile.",
+    "그는 웃으며 비판을 대수롭지 않게 넘겼어."
+   ]
+  }
+ ]
+}

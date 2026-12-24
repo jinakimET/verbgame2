@@ -1,0 +1,104 @@
+{
+ "no": "018",
+ "theme": "부탁과 도움",
+ "coverTitle": "부탁하고 <em>도울</em> 때<br>쓰는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#370617",
+  "accent": "#FFBA08",
+  "paper": "#FFE5EC",
+  "ink": "#370617"
+ },
+ "q": [
+  {
+   "sit": "나 믿어도 돼.<br>꼭 해낼게.",
+   "gloss": "누군가를 믿고 의지할 때",
+   "en": "You can always<br><u></u> me.",
+   "ans": 0,
+   "key": "counting on",
+   "opts": [
+    {
+     "v": "count on",
+     "m": "~을 믿고 의지하다",
+     "ko": "네가 와주길 믿고 있을게."
+    },
+    {
+     "v": "check on",
+     "m": "~의 상태를 살펴보다",
+     "ex": "I'll check on the baby in a minute.",
+     "ko": "잠시 후에 아기 상태를 볼게."
+    },
+    {
+     "v": "carry on",
+     "m": "계속하다",
+     "ex": "Please carry on with your work.",
+     "ko": "하던 일 계속하세요."
+    }
+   ],
+   "ex": [
+    "I'm counting on you to be there.",
+    "네가 와주길 믿고 있을게."
+   ]
+  },
+  {
+   "sit": "이사하는 거 좀<br>도와줄 수 있어?",
+   "gloss": "일을 거들어 줄 때",
+   "en": "Can you <u></u><br>with the move?",
+   "ans": 1,
+   "key": "helped out",
+   "opts": [
+    {
+     "v": "back out",
+     "m": "(약속에서) 빠지다",
+     "ex": "He backed out at the last second.",
+     "ko": "그는 마지막 순간에 빠졌어."
+    },
+    {
+     "v": "help out",
+     "m": "도와주다, 거들다",
+     "ko": "형은 여름 내내 가게 일을 거들었어."
+    },
+    {
+     "v": "bring out",
+     "m": "꺼내다 / 내놓다",
+     "ex": "They brought out a new model.",
+     "ko": "그들은 신제품을 내놓았어."
+    }
+   ],
+   "ex": [
+    "My brother helped out at the shop all summer.",
+    "형은 여름 내내 가게 일을 거들었어."
+   ]
+  },
+  {
+   "sit": "이번 주말에<br>우리 강아지 좀 봐줄래?",
+   "gloss": "누군가를 맡아 돌봐 줄 때",
+   "en": "Could you <u></u><br>my dog this weekend?",
+   "ans": 2,
+   "key": "looks after",
+   "opts": [
+    {
+     "v": "look out",
+     "m": "조심하다",
+     "ex": "Look out! There's a car coming.",
+     "ko": "조심해! 차가 온다."
+    },
+    {
+     "v": "look for",
+     "m": "~을 찾다",
+     "ex": "I'm looking for my keys.",
+     "ko": "열쇠를 찾고 있어."
+    },
+    {
+     "v": "look after",
+     "m": "~을 돌보다",
+     "ko": "그녀는 매일 할머니를 돌봐드려."
+    }
+   ],
+   "ex": [
+    "She looks after her grandmother every day.",
+    "그녀는 매일 할머니를 돌봐드려."
+   ]
+  }
+ ]
+}

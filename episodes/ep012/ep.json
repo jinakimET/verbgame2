@@ -1,0 +1,104 @@
+{
+ "no": "012",
+ "theme": "몸과 건강",
+ "coverTitle": "몸과 <em>건강</em> 얘기에<br>쓰는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#2B2D42",
+  "accent": "#EF8354",
+  "paper": "#EDF2F4",
+  "ink": "#2B2D42"
+ },
+ "q": [
+  {
+   "sit": "요즘 아침마다<br>헬스장에서 운동해.",
+   "gloss": "규칙적으로 몸을 단련할 때",
+   "en": "I <u></u> at the gym<br>every morning.",
+   "ans": 1,
+   "key": "works out",
+   "opts": [
+    {
+     "v": "wear out",
+     "m": "닳다, 지치게 하다",
+     "ex": "These shoes wore out after one winter.",
+     "ko": "이 신발은 한 겨울 만에 닳아버렸어."
+    },
+    {
+     "v": "work out",
+     "m": "운동하다",
+     "ko": "그녀는 일주일에 최소 네 번 운동해."
+    },
+    {
+     "v": "break out",
+     "m": "(전쟁·불·질병이) 터지다",
+     "ex": "A fire broke out in the building.",
+     "ko": "건물에서 불이 났어."
+    }
+   ],
+   "ex": [
+    "She works out at least four times a week.",
+    "그녀는 일주일에 최소 네 번 운동해."
+   ]
+  },
+  {
+   "sit": "감기는 다 나았어?<br>목소리 괜찮네.",
+   "gloss": "병이나 아픔에서 회복할 때",
+   "en": "Have you <u></u><br>your cold yet?",
+   "ans": 2,
+   "key": "get over",
+   "opts": [
+    {
+     "v": "get away with",
+     "m": "(벌 받지 않고) 넘어가다",
+     "ex": "He got away with cheating on the test.",
+     "ko": "그는 시험 부정행위를 하고도 무사히 넘어갔어."
+    },
+    {
+     "v": "get across",
+     "m": "(생각을) 이해시키다",
+     "ex": "I couldn't get my idea across to him.",
+     "ko": "내 생각을 그에게 이해시킬 수가 없었어."
+    },
+    {
+     "v": "get over",
+     "m": "(병·충격에서) 회복하다",
+     "ko": "그녀가 독감에서 낫는 데 몇 달이 걸렸어."
+    }
+   ],
+   "ex": [
+    "It took her months to get over the flu.",
+    "그녀가 독감에서 낫는 데 몇 달이 걸렸어."
+   ]
+  },
+  {
+   "sit": "너무 더워서<br>하마터면 기절할 뻔했어.",
+   "gloss": "갑자기 의식을 잃을 때",
+   "en": "I almost <u></u><br>from the heat.",
+   "ans": 0,
+   "key": "passed out",
+   "opts": [
+    {
+     "v": "pass out",
+     "m": "기절하다",
+     "ko": "그는 피를 보고 기절했어."
+    },
+    {
+     "v": "hand out",
+     "m": "나눠주다",
+     "ex": "The teacher handed out the test papers.",
+     "ko": "선생님이 시험지를 나눠주셨어."
+    },
+    {
+     "v": "pass down",
+     "m": "(대대로) 물려주다",
+     "ex": "The recipe was passed down through generations.",
+     "ko": "그 레시피는 대대로 전해 내려왔어."
+    }
+   ],
+   "ex": [
+    "He passed out when he saw the blood.",
+    "그는 피를 보고 기절했어."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "no": "015",
+ "theme": "날씨와 하루 일과",
+ "coverTitle": "날씨와 <em>하루</em><br>일과 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#0D1B2A",
+  "accent": "#7BDFF2",
+  "paper": "#E0FBFC",
+  "ink": "#0D1B2A"
+ },
+ "q": [
+  {
+   "sit": "비가 곧 그치고<br>하늘이 개면 좋겠다.",
+   "gloss": "흐린 날씨가 맑아질 때",
+   "en": "I hope the sky will<br><u></u> soon.",
+   "ans": 0,
+   "key": "clear up",
+   "opts": [
+    {
+     "v": "clear up",
+     "m": "(날씨가) 개다",
+     "ko": "오늘 오후엔 날이 갤 거야."
+    },
+    {
+     "v": "cover up",
+     "m": "덮어 가리다",
+     "ex": "He tried to cover up his mistake.",
+     "ko": "그는 자기 실수를 덮으려 했어."
+    },
+    {
+     "v": "pick up",
+     "m": "(속도·바람이) 세지다 / 집다",
+     "ex": "The wind picked up around noon.",
+     "ko": "정오쯤 바람이 세졌어."
+    }
+   ],
+   "ex": [
+    "It should clear up by this afternoon.",
+    "오늘 오후엔 날이 갤 거야."
+   ]
+  },
+  {
+   "sit": "너무 덥다.<br>수영하면서 열 좀 식히자.",
+   "gloss": "더위를 가라앉혀 시원해질 때",
+   "en": "Let's go swimming<br>to <u></u>.",
+   "ans": 1,
+   "key": "cool off",
+   "opts": [
+    {
+     "v": "dry out",
+     "m": "바싹 마르다",
+     "ex": "The soil dried out in the heat.",
+     "ko": "땅이 더위에 바싹 말랐어."
+    },
+    {
+     "v": "cool off",
+     "m": "열을 식히다",
+     "ko": "우리는 더위를 식히려고 호수에 뛰어들었어."
+    },
+    {
+     "v": "warm up",
+     "m": "따뜻해지다 / 준비운동하다",
+     "ex": "Warm up before you run.",
+     "ko": "뛰기 전에 준비운동해."
+    }
+   ],
+   "ex": [
+    "We jumped in the lake to cool off.",
+    "우리는 더위를 식히려고 호수에 뛰어들었어."
+   ]
+  },
+  {
+   "sit": "주말엔 아무 계획 없이<br>늦잠만 자고 싶어.",
+   "gloss": "평소보다 늦게까지 자고 일어날 때",
+   "en": "I just want to <u></u><br>this Saturday.",
+   "ans": 2,
+   "key": "sleep in",
+   "opts": [
+    {
+     "v": "stay up",
+     "m": "(안 자고) 깨어 있다",
+     "ex": "We stayed up all night talking.",
+     "ko": "우리는 밤새 얘기하며 깨어 있었어."
+    },
+    {
+     "v": "sleep over",
+     "m": "(남의 집에서) 자고 가다",
+     "ex": "Can I sleep over at Mia's house?",
+     "ko": "미아네 집에서 자고 와도 돼?"
+    },
+    {
+     "v": "sleep in",
+     "m": "늦잠 자다",
+     "ko": "나는 일요일엔 늦잠 자는 걸 좋아해."
+    }
+   ],
+   "ex": [
+    "I like to sleep in on Sundays.",
+    "나는 일요일엔 늦잠 자는 걸 좋아해."
+   ]
+  }
+ ]
+}

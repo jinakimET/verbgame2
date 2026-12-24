@@ -1,0 +1,104 @@
+{
+ "no": "016",
+ "theme": "존경과 인정",
+ "coverTitle": "존경하고 <em>인정</em>하는<br>말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#3C096C",
+  "accent": "#FF9E00",
+  "paper": "#F3E8FF",
+  "ink": "#3C096C"
+ },
+ "q": [
+  {
+   "sit": "나는 우리 언니를<br>정말 존경해.",
+   "gloss": "마음속으로 우러러볼 때",
+   "en": "I really <u></u><br>my older sister.",
+   "ans": 0,
+   "key": "look up to",
+   "opts": [
+    {
+     "v": "look up to",
+     "m": "~을 존경하다",
+     "ko": "아이들은 흔히 선생님을 존경해."
+    },
+    {
+     "v": "look down on",
+     "m": "~을 얕잡아 보다",
+     "ex": "Don't look down on people who work hard.",
+     "ko": "열심히 일하는 사람을 얕보지 마."
+    },
+    {
+     "v": "look after",
+     "m": "~을 돌보다",
+     "ex": "Could you look after my cat this weekend?",
+     "ko": "이번 주말에 내 고양이 좀 돌봐줄래?"
+    }
+   ],
+   "ex": [
+    "Kids often look up to their teachers.",
+    "아이들은 흔히 선생님을 존경해."
+   ]
+  },
+  {
+   "sit": "그 빨간 코트,<br>진짜 눈에 확 띄더라.",
+   "gloss": "여럿 중에서 도드라져 보일 때",
+   "en": "That red coat<br>really <u></u>.",
+   "ans": 1,
+   "key": "stands out",
+   "opts": [
+    {
+     "v": "stand up for",
+     "m": "~ 편을 들어 주다",
+     "ex": "You should stand up for your friends.",
+     "ko": "친구 편을 들어 줘야지."
+    },
+    {
+     "v": "stand out",
+     "m": "눈에 띄다, 두드러지다",
+     "ko": "그녀의 목소리는 합창단에서 정말 두드러져."
+    },
+    {
+     "v": "stand by",
+     "m": "곁을 지키다",
+     "ex": "I'll stand by you no matter what.",
+     "ko": "무슨 일이 있어도 네 곁을 지킬게."
+    }
+   ],
+   "ex": [
+    "Her voice really stands out in the choir.",
+    "그녀의 목소리는 합창단에서 정말 두드러져."
+   ]
+  },
+  {
+   "sit": "모두의 기대에<br>부응하는 게 부담이야.",
+   "gloss": "기대에 걸맞게 해낼 때",
+   "en": "It's hard to <u></u><br>everyone's expectations.",
+   "ans": 2,
+   "key": "live up to",
+   "opts": [
+    {
+     "v": "make up for",
+     "m": "~을 만회하다",
+     "ex": "I'll make up for lost time.",
+     "ko": "잃어버린 시간을 만회할게."
+    },
+    {
+     "v": "look forward to",
+     "m": "~을 기대하며 기다리다",
+     "ex": "I look forward to your reply.",
+     "ko": "답장 기다리고 있을게."
+    },
+    {
+     "v": "live up to",
+     "m": "(기대에) 부응하다",
+     "ko": "그 영화는 기대에 못 미쳤어."
+    }
+   ],
+   "ex": [
+    "The movie didn't live up to the hype.",
+    "그 영화는 기대에 못 미쳤어."
+   ]
+  }
+ ]
+}
