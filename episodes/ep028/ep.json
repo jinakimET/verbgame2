@@ -1,0 +1,104 @@
+{
+ "no": "028",
+ "theme": "쇼핑과 소비",
+ "coverTitle": "쇼핑할 때 <em>꼭</em><br>쓰는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#3A0CA3",
+  "accent": "#FFD60A",
+  "paper": "#E0E1FF",
+  "ink": "#3A0CA3"
+ },
+ "q": [
+  {
+   "sit": "이 재킷,<br>입어봐도 돼요?",
+   "gloss": "사기 전에 착용해 볼 때",
+   "en": "Can I <u></u><br>this jacket?",
+   "ans": 0,
+   "key": "Try on",
+   "opts": [
+    {
+     "v": "try on",
+     "m": "입어보다",
+     "ko": "검은색도 입어봐."
+    },
+    {
+     "v": "wear out",
+     "m": "닳게 하다",
+     "ex": "Kids wear out shoes fast.",
+     "ko": "애들은 신발을 금방 닳게 해."
+    },
+    {
+     "v": "try out",
+     "m": "시험 삼아 해보다",
+     "ex": "I want to try out the new camera.",
+     "ko": "새 카메라를 한번 써보고 싶어."
+    }
+   ],
+   "ex": [
+    "Try on the black one, too.",
+    "검은색도 입어봐."
+   ]
+  },
+  {
+   "sit": "그 콘서트 표,<br>몇 분 만에 매진됐대.",
+   "gloss": "재고가 전부 팔릴 때",
+   "en": "The tickets <u></u><br>in minutes.",
+   "ans": 1,
+   "key": "sold out",
+   "opts": [
+    {
+     "v": "sell off",
+     "m": "(싸게) 처분하다",
+     "ex": "They sold off old stock cheaply.",
+     "ko": "그들은 묵은 재고를 싸게 처분했어."
+    },
+    {
+     "v": "sell out",
+     "m": "매진되다",
+     "ko": "새 폰이 한 시간 만에 매진됐어."
+    },
+    {
+     "v": "sell up",
+     "m": "(가게·집을) 다 팔고 정리하다",
+     "ex": "He sold up and moved abroad.",
+     "ko": "그는 다 팔고 해외로 갔어."
+    }
+   ],
+   "ex": [
+    "The new phone sold out in an hour.",
+    "새 폰이 한 시간 만에 매진됐어."
+   ]
+  },
+  {
+   "sit": "오늘은 기분이다!<br>신발에 돈 좀 쓸래.",
+   "gloss": "큰맘 먹고 돈을 펑펑 쓸 때",
+   "en": "I'm going to <u></u><br>new shoes today.",
+   "ans": 2,
+   "key": "splurged on",
+   "opts": [
+    {
+     "v": "skimp on",
+     "m": "~을 아끼다, 인색하게 굴다",
+     "ex": "Don't skimp on sunscreen.",
+     "ko": "선크림은 아끼지 마."
+    },
+    {
+     "v": "rip off",
+     "m": "바가지를 씌우다",
+     "ex": "The taxi driver ripped us off.",
+     "ko": "택시 기사가 우리에게 바가지를 씌웠어."
+    },
+    {
+     "v": "splurge on",
+     "m": "~에 돈을 펑펑 쓰다",
+     "ko": "그녀는 명품 가방에 돈을 펑펑 썼어."
+    }
+   ],
+   "ex": [
+    "She splurged on a designer bag.",
+    "그녀는 명품 가방에 돈을 펑펑 썼어."
+   ]
+  }
+ ]
+}

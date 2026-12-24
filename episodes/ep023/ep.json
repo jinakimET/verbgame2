@@ -1,0 +1,104 @@
+{
+ "no": "023",
+ "theme": "일정 조율",
+ "coverTitle": "일정을 <em>조율</em>할 때<br>쓰는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#2D1E2F",
+  "accent": "#F2A65A",
+  "paper": "#F9EBE0",
+  "ink": "#2D1E2F"
+ },
+ "q": [
+  {
+   "sit": "회의를 다음 주로<br>미룰 수 있을까요?",
+   "gloss": "일정을 뒤로 늦출 때",
+   "en": "Can we <u></u><br>the meeting to Friday?",
+   "ans": 0,
+   "key": "pushed back",
+   "opts": [
+    {
+     "v": "push back",
+     "m": "(일정을) 뒤로 미루다",
+     "ko": "그들은 출시를 2주 늦췄어."
+    },
+    {
+     "v": "push on",
+     "m": "계속 밀고 나가다",
+     "ex": "We decided to push on through the storm.",
+     "ko": "우리는 폭풍 속에서도 계속 가기로 했어."
+    },
+    {
+     "v": "move in",
+     "m": "입주하다",
+     "ex": "They move in next Saturday.",
+     "ko": "그들은 다음 토요일에 입주해."
+    }
+   ],
+   "ex": [
+    "They pushed back the launch by two weeks.",
+    "그들은 출시를 2주 늦췄어."
+   ]
+  },
+  {
+   "sit": "일단 목요일로<br>잡아둘게요.",
+   "gloss": "확정은 아니고 임시로 잡을 때",
+   "en": "I'll <u></u> Thursday<br>for now.",
+   "ans": 1,
+   "key": "pencil you in",
+   "opts": [
+    {
+     "v": "write off",
+     "m": "(손실로) 처리하다",
+     "ex": "The company wrote off the debt.",
+     "ko": "회사는 그 빚을 손실 처리했어."
+    },
+    {
+     "v": "pencil in",
+     "m": "(임시로) 일정에 넣다",
+     "ko": "월요일 아침으로 일단 잡아둘게요."
+    },
+    {
+     "v": "fill out",
+     "m": "(서류를) 작성하다",
+     "ex": "Please fill out this form.",
+     "ko": "이 양식을 작성해 주세요."
+    }
+   ],
+   "ex": [
+    "Let me pencil you in for Monday morning.",
+    "월요일 아침으로 일단 잡아둘게요."
+   ]
+  },
+  {
+   "sit": "내일 면접 세 개<br>잡아놨어.",
+   "gloss": "미리 일정을 준비해 둘 때",
+   "en": "I've <u></u> three<br>interviews tomorrow.",
+   "ans": 2,
+   "key": "lined up",
+   "opts": [
+    {
+     "v": "hold out",
+     "m": "버티다",
+     "ex": "Our supplies can't hold out much longer.",
+     "ko": "보급품이 더는 못 버텨."
+    },
+    {
+     "v": "wear off",
+     "m": "(효과가) 사라지다",
+     "ex": "The painkiller started to wear off.",
+     "ko": "진통제 효과가 사라지기 시작했어."
+    },
+    {
+     "v": "line up",
+     "m": "미리 마련해 놓다, 줄 세우다",
+     "ko": "그녀는 그만두기 전에 새 직장을 구해놨어."
+    }
+   ],
+   "ex": [
+    "She lined up a new job before she quit.",
+    "그녀는 그만두기 전에 새 직장을 구해놨어."
+   ]
+  }
+ ]
+}

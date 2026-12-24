@@ -1,0 +1,104 @@
+{
+ "no": "021",
+ "theme": "회의에서 쓰는 말",
+ "coverTitle": "회의에서 <em>꼭</em><br>쓰는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#1A1A2E",
+  "accent": "#E94560",
+  "paper": "#F5F5F5",
+  "ink": "#1A1A2E"
+ },
+ "q": [
+  {
+   "sit": "그 얘기는 회의에서<br>꺼내지 말자.",
+   "gloss": "화제를 처음 꺼낼 때",
+   "en": "Let's not <u></u><br>that in the meeting.",
+   "ans": 0,
+   "key": "brought up",
+   "opts": [
+    {
+     "v": "bring up",
+     "m": "(화제를) 꺼내다",
+     "ko": "그녀가 흥미로운 점을 꺼냈어."
+    },
+    {
+     "v": "bring along",
+     "m": "~을 데려오다, 가져오다",
+     "ex": "You can bring along a friend.",
+     "ko": "친구를 데려와도 돼."
+    },
+    {
+     "v": "bring down",
+     "m": "~을 끌어내리다",
+     "ex": "The scandal brought down the mayor.",
+     "ko": "그 스캔들로 시장이 무너졌어."
+    }
+   ],
+   "ex": [
+    "She brought up an interesting point.",
+    "그녀가 흥미로운 점을 꺼냈어."
+   ]
+  },
+  {
+   "sit": "발표 자료,<br>같이 한번 훑어보자.",
+   "gloss": "내용을 처음부터 살펴볼 때",
+   "en": "Let's <u></u> the slides<br>together before Monday.",
+   "ans": 1,
+   "key": "go over",
+   "opts": [
+    {
+     "v": "go off",
+     "m": "(알람이) 울리다 / 상하다",
+     "ex": "My alarm went off at six.",
+     "ko": "내 알람이 6시에 울렸어."
+    },
+    {
+     "v": "go over",
+     "m": "꼼꼼히 검토하다",
+     "ko": "예산을 한 번 더 훑어보자."
+    },
+    {
+     "v": "go under",
+     "m": "(회사가) 망하다",
+     "ex": "The company went under last year.",
+     "ko": "그 회사는 작년에 망했어."
+    }
+   ],
+   "ex": [
+    "Let's go over the budget one more time.",
+    "예산을 한 번 더 훑어보자."
+   ]
+  },
+  {
+   "sit": "마지막으로 정리하면,<br>시간이 더 필요해요.",
+   "gloss": "내용을 짧게 요약할 때",
+   "en": "To <u></u>,<br>we need more time.",
+   "ans": 2,
+   "key": "sum up",
+   "opts": [
+    {
+     "v": "add up",
+     "m": "말이 되다 / 합산하다",
+     "ex": "His story doesn't add up.",
+     "ko": "그의 이야기는 앞뒤가 안 맞아."
+    },
+    {
+     "v": "wind down",
+     "m": "서서히 마무리되다",
+     "ex": "The party started to wind down at midnight.",
+     "ko": "파티는 자정쯤 서서히 끝나갔어."
+    },
+    {
+     "v": "sum up",
+     "m": "요약하다",
+     "ko": "보고서를 1분 안에 요약해 줄래?"
+    }
+   ],
+   "ex": [
+    "Can you sum up the report in one minute?",
+    "보고서를 1분 안에 요약해 줄래?"
+   ]
+  }
+ ]
+}

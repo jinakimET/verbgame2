@@ -1,0 +1,104 @@
+{
+ "no": "024",
+ "theme": "승인과 평가",
+ "coverTitle": "승인하고 <em>평가</em>할 때<br>쓰는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#0B3C49",
+  "accent": "#FFA69E",
+  "paper": "#FAF3DD",
+  "ink": "#0B3C49"
+ },
+ "q": [
+  {
+   "sit": "사장님이 이 계획을<br>최종 승인해야 해요.",
+   "gloss": "최종 결재·승인을 할 때",
+   "en": "The boss must <u></u><br>the plan.",
+   "ans": 0,
+   "key": "signed off on",
+   "opts": [
+    {
+     "v": "sign off on",
+     "m": "~을 최종 승인하다",
+     "ko": "이사님이 예산을 최종 승인했어."
+    },
+    {
+     "v": "sign up for",
+     "m": "~에 등록하다",
+     "ex": "I signed up for a cooking class.",
+     "ko": "요리 수업에 등록했어."
+    },
+    {
+     "v": "sign in",
+     "m": "로그인하다 / 서명하고 들어가다",
+     "ex": "Please sign in at the front desk.",
+     "ko": "안내 데스크에서 서명하고 들어가세요."
+    }
+   ],
+   "ex": [
+    "The director signed off on the budget.",
+    "이사님이 예산을 최종 승인했어."
+   ]
+  },
+  {
+   "sit": "이번 분기엔 우리 모두<br>더 분발해야 해요.",
+   "gloss": "더 노력해서 나설 때",
+   "en": "We all need to <u></u><br>this quarter.",
+   "ans": 1,
+   "key": "stepped up",
+   "opts": [
+    {
+     "v": "step down",
+     "m": "(자리에서) 물러나다",
+     "ex": "The CEO will step down next year.",
+     "ko": "CEO는 내년에 물러날 거야."
+    },
+    {
+     "v": "step up",
+     "m": "더 분발하다, 나서다",
+     "ko": "팀이 필요로 할 때 그녀가 나서 줬어."
+    },
+    {
+     "v": "step aside",
+     "m": "옆으로 비키다",
+     "ex": "Please step aside and let them pass.",
+     "ko": "비켜서 그들이 지나가게 해주세요."
+    }
+   ],
+   "ex": [
+    "She stepped up when the team needed her.",
+    "팀이 필요로 할 때 그녀가 나서 줬어."
+   ]
+  },
+  {
+   "sit": "이번 계약이 회사에<br>큰 수익을 가져다줄 거야.",
+   "gloss": "수익·성과를 들여올 때",
+   "en": "The deal will <u></u><br>millions.",
+   "ans": 2,
+   "key": "brought in",
+   "opts": [
+    {
+     "v": "bring about",
+     "m": "~을 초래하다",
+     "ex": "The new law brought about big changes.",
+     "ko": "새 법이 큰 변화를 가져왔어."
+    },
+    {
+     "v": "bring back",
+     "m": "되돌려 놓다",
+     "ex": "This song brings back memories.",
+     "ko": "이 노래는 추억을 떠올리게 해."
+    },
+    {
+     "v": "bring in",
+     "m": "(수익을) 벌어들이다",
+     "ko": "그녀의 새 책은 큰돈을 벌어다 줬어."
+    }
+   ],
+   "ex": [
+    "Her new book brought in a lot of money.",
+    "그녀의 새 책은 큰돈을 벌어다 줬어."
+   ]
+  }
+ ]
+}

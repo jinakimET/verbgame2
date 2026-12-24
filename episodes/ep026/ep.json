@@ -1,0 +1,104 @@
+{
+ "no": "026",
+ "theme": "이동과 교통",
+ "coverTitle": "오가고 <em>태우고</em><br>내려주는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#1D3557",
+  "accent": "#FFB4A2",
+  "paper": "#F1FAEE",
+  "ink": "#1D3557"
+ },
+ "q": [
+  {
+   "sit": "공항으로 내가<br>데리러 갈게.",
+   "gloss": "차로 사람을 태우러 갈 때",
+   "en": "I'll <u></u> you<br>at the airport.",
+   "ans": 0,
+   "key": "pick up",
+   "opts": [
+    {
+     "v": "pick up",
+     "m": "(차로) 태우러 가다",
+     "ko": "애들 학교에서 좀 데려올래?"
+    },
+    {
+     "v": "pick on",
+     "m": "~을 괴롭히다",
+     "ex": "Stop picking on your little brother.",
+     "ko": "동생 그만 괴롭혀."
+    },
+    {
+     "v": "pick at",
+     "m": "(음식을) 깨작거리다",
+     "ex": "She just picked at her dinner.",
+     "ko": "그녀는 저녁을 깨작거리기만 했어."
+    }
+   ],
+   "ex": [
+    "Can you pick up the kids from school?",
+    "애들 학교에서 좀 데려올래?"
+   ]
+  },
+  {
+   "sit": "역 앞에서<br>내려줄게.",
+   "gloss": "타고 온 사람을 내려줄 때",
+   "en": "I'll <u></u> you<br>at the station.",
+   "ans": 1,
+   "key": "drop me off",
+   "opts": [
+    {
+     "v": "drop by",
+     "m": "잠깐 들르다",
+     "ex": "I'll drop by after work.",
+     "ko": "퇴근하고 잠깐 들를게."
+    },
+    {
+     "v": "drop off",
+     "m": "(차에서) 내려주다",
+     "ko": "저 모퉁이에서 내려줄래?"
+    },
+    {
+     "v": "drop out",
+     "m": "중도에 그만두다",
+     "ex": "He dropped out of college.",
+     "ko": "그는 대학을 중퇴했어."
+    }
+   ],
+   "ex": [
+    "Could you drop me off at the corner?",
+    "저 모퉁이에서 내려줄래?"
+   ]
+  },
+  {
+   "sit": "길이 막혀서<br>꼼짝없이 갇혀 있었어.",
+   "gloss": "지체돼서 발이 묶일 때",
+   "en": "I got <u></u><br>in traffic.",
+   "ans": 2,
+   "key": "held up",
+   "opts": [
+    {
+     "v": "hold on",
+     "m": "잠시 기다리다",
+     "ex": "Hold on, I'm almost done.",
+     "ko": "잠깐만, 거의 다 했어."
+    },
+    {
+     "v": "hold out",
+     "m": "버티다",
+     "ex": "The town held out for weeks.",
+     "ko": "그 마을은 몇 주를 버텼어."
+    },
+    {
+     "v": "hold up",
+     "m": "지연시키다, 붙잡다",
+     "ko": "비행기가 악천후로 지연됐어."
+    }
+   ],
+   "ex": [
+    "The flight was held up by bad weather.",
+    "비행기가 악천후로 지연됐어."
+   ]
+  }
+ ]
+}

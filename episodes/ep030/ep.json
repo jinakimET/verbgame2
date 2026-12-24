@@ -1,0 +1,104 @@
+{
+ "no": "030",
+ "theme": "총복습 스페셜",
+ "coverTitle": "한 번에 정리하는<br><em>총복습</em> 퀴즈",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#000814",
+  "accent": "#FFC300",
+  "paper": "#FFFDF0",
+  "ink": "#000814"
+ },
+ "q": [
+  {
+   "sit": "그 유행은 순식간에<br>퍼졌어.",
+   "gloss": "유행·아이디어가 널리 퍼질 때",
+   "en": "That trend <u></u><br>quickly.",
+   "ans": 0,
+   "key": "caught on",
+   "opts": [
+    {
+     "v": "catch on",
+     "m": "유행하다, 인기를 얻다",
+     "ko": "새 게임이 곧바로 인기를 끌었어."
+    },
+    {
+     "v": "catch up",
+     "m": "따라잡다, 근황을 나누다",
+     "ex": "Let's catch up over coffee.",
+     "ko": "커피 마시며 근황 얘기하자."
+    },
+    {
+     "v": "keep up with",
+     "m": "~에 뒤처지지 않다",
+     "ex": "It's hard to keep up with her.",
+     "ko": "그녀를 따라가기 힘들어."
+    }
+   ],
+   "ex": [
+    "The new game caught on right away.",
+    "새 게임이 곧바로 인기를 끌었어."
+   ]
+  },
+  {
+   "sit": "야근이 계속돼서<br>완전히 지쳐버렸어.",
+   "gloss": "의욕이 바닥나 소진될 때",
+   "en": "I'm totally <u></u><br>from work.",
+   "ans": 1,
+   "key": "burned out",
+   "opts": [
+    {
+     "v": "wear out",
+     "m": "닳게 하다, 지치게 하다",
+     "ex": "The long trip wore me out.",
+     "ko": "긴 여행에 지쳐버렸어."
+    },
+    {
+     "v": "burn out",
+     "m": "지쳐 소진되다",
+     "ko": "그는 몇 년간 야근한 끝에 번아웃됐어."
+    },
+    {
+     "v": "tear up",
+     "m": "눈물이 글썽이다",
+     "ex": "I tear up at sad movies.",
+     "ko": "슬픈 영화를 보면 눈물이 글썽여."
+    }
+   ],
+   "ex": [
+    "He burned out after years of overtime.",
+    "그는 몇 년간 야근한 끝에 번아웃됐어."
+   ]
+  },
+  {
+   "sit": "시험 완전히<br>망쳐버렸어.",
+   "gloss": "큰 실수로 일을 그르칠 때",
+   "en": "I totally <u></u><br>the exam.",
+   "ans": 2,
+   "key": "mess up",
+   "opts": [
+    {
+     "v": "mix up",
+     "m": "헷갈리다",
+     "ex": "I mixed up the two dates.",
+     "ko": "두 날짜를 헷갈렸어."
+    },
+    {
+     "v": "make up",
+     "m": "지어내다 / 화해하다",
+     "ex": "They made up after the fight.",
+     "ko": "그들은 싸운 뒤 화해했어."
+    },
+    {
+     "v": "mess up",
+     "m": "(일을) 망치다",
+     "ko": "발표 망치지 마."
+    }
+   ],
+   "ex": [
+    "Don't mess up the presentation.",
+    "발표 망치지 마."
+   ]
+  }
+ ]
+}

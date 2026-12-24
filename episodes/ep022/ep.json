@@ -1,0 +1,104 @@
+{
+ "no": "022",
+ "theme": "보고와 연락",
+ "coverTitle": "보고하고 <em>연락</em>할 때<br>쓰는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#004E64",
+  "accent": "#FFD166",
+  "paper": "#E8F4F8",
+  "ink": "#004E64"
+ },
+ "q": [
+  {
+   "sit": "내일까지 다시<br>연락드릴게요.",
+   "gloss": "나중에 다시 답을 줄 때",
+   "en": "I'll <u></u> you<br>by tomorrow.",
+   "ans": 0,
+   "key": "reach out to",
+   "opts": [
+    {
+     "v": "reach out to",
+     "m": "~에게 연락하다",
+     "ko": "궁금한 게 있으면 저에게 연락 주세요."
+    },
+    {
+     "v": "get by",
+     "m": "그럭저럭 버티다",
+     "ex": "We can get by on one salary.",
+     "ko": "월급 하나로도 그럭저럭 살 수 있어."
+    },
+    {
+     "v": "get ahead",
+     "m": "앞서 나가다",
+     "ex": "She works hard to get ahead.",
+     "ko": "그녀는 앞서 나가려고 열심히 일해."
+    }
+   ],
+   "ex": [
+    "Please reach out to me if you have questions.",
+    "궁금한 게 있으면 저에게 연락 주세요."
+   ]
+  },
+  {
+   "sit": "내일 하루만<br>내 일 좀 대신 해줄래?",
+   "gloss": "자리를 비운 사람을 대신할 때",
+   "en": "Can you <u></u><br>for me tomorrow?",
+   "ans": 1,
+   "key": "filled in for",
+   "opts": [
+    {
+     "v": "log in",
+     "m": "로그인하다",
+     "ex": "Please log in to your account first.",
+     "ko": "먼저 계정에 로그인하세요."
+    },
+    {
+     "v": "fill in for",
+     "m": "~을 대신하다",
+     "ko": "그녀는 어제 매니저 대신 일했어."
+    },
+    {
+     "v": "check in",
+     "m": "(공항·호텔에서) 체크인하다",
+     "ex": "We check in at three o'clock.",
+     "ko": "우리는 3시에 체크인해."
+    }
+   ],
+   "ex": [
+    "She filled in for the manager yesterday.",
+    "그녀는 어제 매니저 대신 일했어."
+   ]
+  },
+  {
+   "sit": "오류를 짚어줘서<br>고마워요.",
+   "gloss": "문제를 콕 집어 말해 줄 때",
+   "en": "Thanks for <u></u><br>the error.",
+   "ans": 2,
+   "key": "pointed out",
+   "opts": [
+    {
+     "v": "carry out",
+     "m": "(계획을) 실행하다",
+     "ex": "They carried out the plan perfectly.",
+     "ko": "그들은 계획을 완벽히 실행했어."
+    },
+    {
+     "v": "break down",
+     "m": "분석하다 / 고장 나다",
+     "ex": "Let me break down the numbers for you.",
+     "ko": "수치를 쪼개서 설명해 줄게."
+    },
+    {
+     "v": "point out",
+     "m": "(문제를) 짚어 말하다",
+     "ko": "그가 보고서의 실수를 짚어줬어."
+    }
+   ],
+   "ex": [
+    "He pointed out a mistake in the report.",
+    "그가 보고서의 실수를 짚어줬어."
+   ]
+  }
+ ]
+}

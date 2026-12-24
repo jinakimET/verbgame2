@@ -1,0 +1,104 @@
+{
+ "no": "029",
+ "theme": "세 단어 구동사",
+ "coverTitle": "세 단어로 된<br><em>구동사</em>는?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#10451D",
+  "accent": "#FF9B71",
+  "paper": "#F0FFF1",
+  "ink": "#10451D"
+ },
+ "q": [
+  {
+   "sit": "곧 만날 날이<br>기대돼요.",
+   "gloss": "좋은 일을 기다리며 설렐 때",
+   "en": "I'm <u></u><br>seeing you soon.",
+   "ans": 0,
+   "key": "looking forward to",
+   "opts": [
+    {
+     "v": "look forward to",
+     "m": "~을 기대하다",
+     "ko": "우리는 연휴를 기다리고 있어."
+    },
+    {
+     "v": "look out for",
+     "m": "~을 조심하다, 살피다",
+     "ex": "Look out for slippery floors.",
+     "ko": "미끄러운 바닥을 조심해."
+    },
+    {
+     "v": "look back on",
+     "m": "~을 돌이켜보다",
+     "ex": "I look back on those days fondly.",
+     "ko": "그 시절을 애틋하게 돌아봐."
+    }
+   ],
+   "ex": [
+    "We're looking forward to the holidays.",
+    "우리는 연휴를 기다리고 있어."
+   ]
+  },
+  {
+   "sit": "버스를 놓쳐서 결국<br>집까지 걸어왔어.",
+   "gloss": "여러 과정 끝에 결과가 날 때",
+   "en": "We <u></u> walking<br>home.",
+   "ans": 1,
+   "key": "ended up",
+   "opts": [
+    {
+     "v": "keep on",
+     "m": "계속하다",
+     "ex": "Keep on trying, you'll get it.",
+     "ko": "계속 해봐, 될 거야."
+    },
+    {
+     "v": "end up",
+     "m": "결국 ~하게 되다",
+     "ko": "결국 저녁까지 먹고 갔어."
+    },
+    {
+     "v": "turn around",
+     "m": "방향을 돌리다",
+     "ex": "The car turned around and left.",
+     "ko": "차가 돌아서 떠났어."
+    }
+   ],
+   "ex": [
+    "I ended up staying for dinner.",
+    "결국 저녁까지 먹고 갔어."
+   ]
+  },
+  {
+   "sit": "묵은 잡동사니는<br>이제 치워버리자.",
+   "gloss": "필요 없는 걸 처분할 때",
+   "en": "Let's <u></u><br>this old junk.",
+   "ans": 2,
+   "key": "get rid of",
+   "opts": [
+    {
+     "v": "get ahead of",
+     "m": "~를 앞서다",
+     "ex": "She got ahead of everyone in class.",
+     "ko": "그녀는 반에서 모두를 앞섰어."
+    },
+    {
+     "v": "get hold of",
+     "m": "~을 손에 넣다 / 연락이 닿다",
+     "ex": "I couldn't get hold of him all day.",
+     "ko": "하루 종일 그와 연락이 닿지 않았어."
+    },
+    {
+     "v": "get rid of",
+     "m": "~을 없애다, 처분하다",
+     "ko": "이 낡은 옷들을 처분해야 해."
+    }
+   ],
+   "ex": [
+    "I need to get rid of these old clothes.",
+    "이 낡은 옷들을 처분해야 해."
+   ]
+  }
+ ]
+}

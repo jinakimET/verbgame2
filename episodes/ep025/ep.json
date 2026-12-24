@@ -1,0 +1,104 @@
+{
+ "no": "025",
+ "theme": "이직과 퇴사",
+ "coverTitle": "이직과 <em>새 출발</em>에<br>쓰는 말은?",
+ "coverSub": "구동사 3택 퀴즈 · 3문제",
+ "palette": {
+  "bg": "#1F2041",
+  "accent": "#F0C808",
+  "paper": "#DDE5B6",
+  "ink": "#1F2041"
+ },
+ "q": [
+  {
+   "sit": "어제 사직서를<br>냈어.",
+   "gloss": "서류를 제출할 때",
+   "en": "I <u></u> my resignation<br>yesterday.",
+   "ans": 0,
+   "key": "handed in",
+   "opts": [
+    {
+     "v": "hand in",
+     "m": "제출하다",
+     "ko": "그녀는 월요일에 사직서를 냈어."
+    },
+    {
+     "v": "hand out",
+     "m": "나눠주다",
+     "ex": "He handed out flyers on the street.",
+     "ko": "그는 길에서 전단지를 나눠줬어."
+    },
+    {
+     "v": "hand down",
+     "m": "물려주다",
+     "ex": "This ring was handed down from my grandma.",
+     "ko": "이 반지는 할머니께 물려받은 거야."
+    }
+   ],
+   "ex": [
+    "She handed in her notice on Monday.",
+    "그녀는 월요일에 사직서를 냈어."
+   ]
+  },
+  {
+   "sit": "이제 새로운 일로<br>넘어갈 때가 됐어.",
+   "gloss": "지난 일을 두고 다음으로 나아갈 때",
+   "en": "It's time to <u></u><br>to something new.",
+   "ans": 1,
+   "key": "move on",
+   "opts": [
+    {
+     "v": "move out",
+     "m": "이사 나가다",
+     "ex": "He moved out last month.",
+     "ko": "그는 지난달에 이사 나갔어."
+    },
+    {
+     "v": "move on",
+     "m": "다음으로 넘어가다, 나아가다",
+     "ko": "이별 후에 앞으로 나아가기는 어려워."
+    },
+    {
+     "v": "hold on",
+     "m": "잠시 기다리다",
+     "ex": "Hold on, I'll be right back.",
+     "ko": "잠깐만, 금방 올게."
+    }
+   ],
+   "ex": [
+    "It's hard to move on after a breakup.",
+    "이별 후에 앞으로 나아가기는 어려워."
+   ]
+  },
+  {
+   "sit": "새 직장에<br>아직 적응하는 중이야.",
+   "gloss": "새 환경에 자리 잡아 익숙해질 때",
+   "en": "I'm still trying to <u></u><br>at my new job.",
+   "ans": 2,
+   "key": "settle in",
+   "opts": [
+    {
+     "v": "settle for",
+     "m": "~에 만족하다, 타협하다",
+     "ex": "Don't settle for less than you deserve.",
+     "ko": "누릴 자격보다 못한 걸로 타협하지 마."
+    },
+    {
+     "v": "settle down",
+     "m": "진정하다 / 정착하다",
+     "ex": "Everyone, please settle down.",
+     "ko": "여러분, 조용히 해주세요."
+    },
+    {
+     "v": "settle in",
+     "m": "자리 잡다, 적응하다",
+     "ko": "여기 적응하는 데 한 달 걸렸어."
+    }
+   ],
+   "ex": [
+    "It took me a month to settle in here.",
+    "여기 적응하는 데 한 달 걸렸어."
+   ]
+  }
+ ]
+}
