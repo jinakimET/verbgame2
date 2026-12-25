@@ -32,7 +32,7 @@ EPS.append(dict(no=36,ab='CULT',area='예술·문화',topic='문화가 상품이
  ("원문은 위험을 짚는다. 상업화(commercialization)가 진행되면 문화 오락이 서로 비슷해지고(homogeneous) 본래의 ‘메시지’를 잃어 관객이 희석(dilution)될 수 있다. 상업적이지 않은 작은 독립 행사가 따로 생겨 관객을 더 나눌 수도 있다.\n계획자와 이해관계자(stakeholders)는 이 위험을 재정적 이익과 견주어 균형을 잡아야 한다. 새로운 정치·사회·종교 환경은 새로운 문화와 새로운 체험을 만들어 낸다.\n⟦상업화의 이익과 본래 의미 사이에 균형이 필요하다.⟧ 문화를 지키려는 노력은 현실에서 어떻게 나타났을까?",
   "출처: 2026학년도 수능 영어 24번 원문"),
  ("유네스코는 2003년 10월 17일 ‘무형문화유산 보호 협약’을 채택했고, 이 협약은 2006년 4월 20일 발효되었다. 문화가 사라지거나 변질될 수 있다는 인식이 국제 협약으로까지 나타났다는 뜻으로 읽을 수 있다. 다만 이 협약이 원문의 ‘문화 오락’ 문제를 직접 다룬다는 말은 아니다.\n원문은 이 분야를 건강한 성장 부문으로 보면서도, 그 본성상 착취(exploitation)에 취약하다고 마무리한다. 이 글의 핵심 단어를 짚어 볼까요?",
-  "출처: 2026학년도 수능 영어 24번 원문 · UNESCO 무형문화유산 보호 협약(2003) · 연결은 이 편의 해석")],
+  "출처: 2026학년도 수능 영어 24번 원문 · UNESCO 무형문화유산 보호 협약(2003) · 연결은 이 편의 해석 · 무형문화유산: 춤·노래·의례·공예 기술처럼 형태 없이 사람을 통해 전해지는 문화유산")],
  words=[[('commercialization','상업화','Commercialization can change a festival.'),('homogeneous','동질적인','Events may become homogeneous.'),('dilution','희석','Dilution weakens the original message.')],
         [('exploitation','착취, 이용','Culture is delicate in the face of exploitation.'),('stakeholder','이해관계자','Every stakeholder wants a balance.'),('commemoration','기념행사','The commemoration grew into a big event.')]]))
 EPS.append(dict(no=37,ab='TRAN',area='경제·사회',topic='대중교통은 속도보다 배차 간격',

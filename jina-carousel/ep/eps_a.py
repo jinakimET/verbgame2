@@ -46,7 +46,7 @@ EPS.append(dict(no=30,ab='BAZA',area='경제·사회',topic='흥정으로 값이
   "출처: Geertz, “Suq: The Bazaar Economy in Sefrou”, Meaning and Order in Moroccan Society (1979)"),
  ("2024학년도 수능 30번 원문은 인도 델리의 바자를 예로 든다. 사는 사람과 파는 사람은 서로의 제약(restrictions)을 알고 있다. 각자 속한 계층이 무엇을 필수품(necessity)으로, 무엇을 사치로 보는지도 서로 이해한다.\n비디오 게임은 식료품 같은 생활 필수품만큼 절실하지 않다. 그래서 파는 사람은 게임 값을 너무 높게 부르지 않도록 조심한다. 사는 사람이 게임을 절대적 필수품으로 여기지 않을 것을 알고 있기 때문이다.\n⟦값은 흥정의 말솜씨보다 서로의 사정을 아는 데서 나온다.⟧ 그렇다면 그 앎은 어디서 올까?",
   "출처: 2024학년도 수능 영어 30번 원문 대조"),
- ("원문은 이렇게 닫는다. 가격에 대한 합의(consensus)는 서로의 선호와 한계를 아는 데서 이루어지며, 그 앎은 비슷한 문화적·경제적 세계에 속해 있다는 데서 온다. 바자 경제는 겉보기에 유연한 가격 결정 방식이지만, 그 아래에는 더 오래가는 공유된 문화의 끈이 있다.\n⟦유연해 보이는 가격도 공유된 문화 위에 놓여 있다.⟧ 이 글이 쓴 핵심 단어를 짚어 볼까요?",
+ ("원문은 이렇게 닫는다. 가격에 대한 합의(consensus)는 서로의 선호와 한계를 아는 데서 이루어지며, 그 앎은 비슷한 문화적·경제적 세계에 속해 있다는 데서 온다. 바자 경제(흥정과 단골로 값이 정해지는 시장)는 겉보기에 유연한 가격 결정 방식이지만, 그 아래에는 더 오래가는 공유된 문화의 끈이 있다.\n⟦유연해 보이는 가격도 공유된 문화 위에 놓여 있다.⟧ 이 글이 쓴 핵심 단어를 짚어 볼까요?",
   "출처: 2024학년도 수능 영어 30번 원문 · 원문에는 델리 사례만 나오며 다른 시장으로 일반화하지 않음")],
  words=[[('restriction','제약','Each side knows the other’s restrictions.'),('constraint','압박, 제약','Money constraints shape what we buy.'),('necessity','필수품','Food is a necessity, not a luxury.')],
         [('assess','가늠하다','They assess each other’s budgets.'),('possession','소유','Possession of a game is not urgent.'),('consensus','합의','A price consensus appears over time.')]]))
