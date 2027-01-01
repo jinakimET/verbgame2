@@ -407,6 +407,88 @@
     "key": "2026-12-02-news-english#14",
     "sig": "12ded00edf"
    }
+  ],
+  [
+   {
+    "key": "2026-12-02-news-english#15",
+    "sig": "d267b42513"
+   },
+   {
+    "key": "2026-12-02-news-english#16",
+    "sig": "027b989571"
+   },
+   {
+    "key": "2026-12-02-news-english#17",
+    "sig": "2f8af9547a"
+   },
+   {
+    "key": "2026-12-02-news-english#18",
+    "sig": "c30b1e75bf"
+   },
+   {
+    "key": "2026-12-02-news-english#19",
+    "sig": "a795456e21"
+   },
+   {
+    "key": "2026-12-02-news-english#20",
+    "sig": "8542065dd3"
+   },
+   {
+    "key": "2026-12-02-news-english#21",
+    "sig": "70b7ce24fe"
+   },
+   {
+    "key": "2026-12-02-news-english#22",
+    "sig": "f697aa0bb9"
+   },
+   {
+    "key": "2026-12-02-news-english#23",
+    "sig": "727914feb5"
+   },
+   {
+    "key": "2026-12-02-news-english#24",
+    "sig": "78fc8d67e5"
+   },
+   {
+    "key": "2026-12-02-news-english#25",
+    "sig": "4e4e8f7f2a"
+   },
+   {
+    "key": "2026-12-25-zoom20#01",
+    "sig": "1703e3f86b"
+   },
+   {
+    "key": "2026-12-25-zoom20#02",
+    "sig": "f0f8397dc8"
+   },
+   {
+    "key": "2026-12-25-zoom20#03",
+    "sig": "e70f293832"
+   },
+   {
+    "key": "2026-12-25-zoom20#04",
+    "sig": "334e31db74"
+   },
+   {
+    "key": "2026-12-25-zoom20#05",
+    "sig": "d1510d8639"
+   },
+   {
+    "key": "2026-12-25-zoom20#06",
+    "sig": "dada4f2847"
+   },
+   {
+    "key": "2026-12-25-zoom20#07",
+    "sig": "1d255195a8"
+   },
+   {
+    "key": "2026-12-25-zoom20#08",
+    "sig": "a98f8aeddd"
+   },
+   {
+    "key": "2026-12-25-zoom20#09",
+    "sig": "b9e787ec78"
+   }
   ]
  ]
 }
